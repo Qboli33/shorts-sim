@@ -121,3 +121,4 @@ Supprimer de `out/` les vidéos publiées depuis plus de 14 jours. Au-delà d'en
 ## À faire
 - bounce_spawn produit des fichiers lourds (environ 40 Mo, avec beaucoup de balles en mouvement). Réduire si le dépôt grossit trop.
 - Nouvelles mécaniques (au moins 1 par semaine) : anneaux concentriques qui se brisent, couleurs qui se convertissent, labyrinthe qui rétrécit, etc.
+- 2026-11-15 : lot du 16 au 22/11 livré (70 Shorts, dossier « Semaine du 2026-11-16 », une seule fois). `device_commit_files` refuse désormais tout nom contenant « : », « ! », « ? », « . » ou «  - » : noms « titre 8h05 AM.mp4 » (ponctuation et « × » retirés, « 1 ball x3 » à la place). Le titre exact reste dans la fiche, avec la colonne Fichier vidéo recopiée du même nom. Trois vidéos du lot remplacées (boucle) ; une quatrième retirée pour la règle de 3 sur 10 (grow_ball). `out/` est désormais ignoré par git (`.gitignore`).

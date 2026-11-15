@@ -36,3 +36,9 @@ Top 5 / Flop 5 (id, titre, vues). Progression Programme Partenaire : abonnés X 
 - Vues par jour : 12 504 (01/11), 9 565 (02/11), 11 924 (03/11), 13 198 (04/11). Pas de relevé de vues après le 04/11.
 - Programme Partenaire : 100 / 1 000 abonnés ; vues Shorts sur 90 jours : environ 47 000 relevées du 01 au 04/11 (0,5 % des 10 M).
 - Production : lot du 09 au 15/11 (70 Shorts, format rétention par défaut, 12,5 à 15,7 s).
+
+## Point du 2026-11-15 (semaine du 09 au 15/11)
+- Abonnés (Metricool YTEV01) : 54 le 01/11, 106 le 09/11, 135 le 14/11 (données en retard de ~1 jour).
+- Vues par jour (YTEV02) : environ 9 000 à 13 000 par jour du 01 au 09/11 (retard de ~3 jours). Pas de vues par vidéo ni par mécanique via Metricool : le bilan par mécanique reste impossible tant que vidIQ n'est pas réautorisé.
+- Progression : 135 abonnés sur 1 000 (14 %), et environ 12 000 vues par jour, soit loin des 10 M sur 90 jours (il faudrait environ 110 000 vues par jour).
+- Publications du lot 09–15/11 : je ne peux pas dire ce que vassili a publié, Metricool ne l'indique pas.
