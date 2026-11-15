@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 out/*/qc/
+
+# Vidéos rendues : livrées par Drive, non versionnées (dépôt déjà à 2 Go)
+out/
