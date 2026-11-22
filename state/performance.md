@@ -42,3 +42,10 @@ Top 5 / Flop 5 (id, titre, vues). Progression Programme Partenaire : abonnés X 
 - Vues par jour (YTEV02) : environ 9 000 à 13 000 par jour du 01 au 09/11 (retard de ~3 jours). Pas de vues par vidéo ni par mécanique via Metricool : le bilan par mécanique reste impossible tant que vidIQ n'est pas réautorisé.
 - Progression : 135 abonnés sur 1 000 (14 %), et environ 12 000 vues par jour, soit loin des 10 M sur 90 jours (il faudrait environ 110 000 vues par jour).
 - Publications du lot 09–15/11 : je ne peux pas dire ce que vassili a publié, Metricool ne l'indique pas.
+
+## Point du 2026-11-22 (semaine du 16 au 22/11)
+- Source : Metricool (YTEV01 abonnés, YTEV02 vues par jour, retard de ~3-4 jours). vidIQ toujours expiré : pas de vues ni de rétention par vidéo, donc pas de top/flop par mécanique.
+- Abonnés : 121 (12/11), 135 (14/11), 163 (16/11), 198 (18/11), 214 (20/11), 226 (21/11). Environ 10 par jour.
+- Vues par jour : 15 065 (12/11), 20 606 (13/11), 35 352 (14/11), 32 908 (15/11), 47 886 (16/11), 43 585 (17/11), 44 751 (18/11). Les vues ont été multipliées par 3 à 4 depuis le passage au format rétention.
+- Progression : 226 / 1 000 abonnés ; au rythme de 45 000 vues par jour, environ 4 M de vues Shorts sur 90 jours (il en faut 10 M).
+- Production : lot du 23 au 29/11, même mix que la semaine passée (grow_ball=2, color_escape=1.3, le reste à 1), faute de chiffres par mécanique.

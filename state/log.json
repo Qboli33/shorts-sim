@@ -27424,5 +27424,7684 @@
    }
   },
   "drive_file": "1 Lundi 16/Which color reaches 6 first 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-01-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 73274722,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "objects": "planets",
+   "root": 62,
+   "r0": 26.59263255432151,
+   "ratio": 1.271170260857672,
+   "gravity": 1045.661592886354,
+   "spawn0": 0.264723212313042,
+   "spawn1": 0.11995364449020814,
+   "p_levels": [
+    0.5,
+    0.3,
+    0.2
+   ],
+   "title_idx": 1,
+   "overlay_idx": 3,
+   "trails": 0,
+   "chad": true,
+   "sfx": "soft:marimba",
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.21185265108643028,
+    "bed_bpm": 100,
+    "bed": "four"
+   }
+  },
+  "title": "Moon to Uranus... can it get there? | Simulation",
+  "description": "Two identical planets merge into the next one, all the way up to the Sun? #shorts #simulation #satisfying #planets",
+  "first_comment": "Did you think it would reach Uranus? 👇",
+  "duration": 15.25,
+  "file": "out/2026-11-23/2026-11-23-01-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-01-merge_balls.mp4",
+  "size_bytes": 24373112,
+  "score": 0.861,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 6,
+   "lmax": 8,
+   "finale_s": 13.05,
+   "score": 358
+  },
+  "render_s": 24.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-01-merge_balls.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "2 same = 1 bigger",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.9,
+    "duration_ok": true,
+    "duration": 15.25,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.31,
+    "first_frame_not_black": true,
+    "size_mb": 24.4
+   }
+  },
+  "drive_file": "1 Lundi 23/Moon to Uranus can it get there 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-02-crusher",
+  "mechanic": "crusher",
+  "seed": 73276720,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 55,
+   "colors": [
+    "RED",
+    "BLUE",
+    "YELLOW",
+    "GREEN"
+   ],
+   "fill": 0.3253707388455445,
+   "r0": 33.25517065453295,
+   "levels": 3,
+   "crush": 9.687329655917694,
+   "t_full": 12.123111814381044,
+   "curve": 0.924940736856425,
+   "speed": 301.57851277912727,
+   "wait": 0.44369616997024586,
+   "lift": 156.34044649779503,
+   "gravity": 1600.0,
+   "title_idx": 0,
+   "overlay_idx": 0,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "penta",
+    "shift": 12,
+    "reverb": 0.14008273047252717,
+    "bed_bpm": 117,
+    "bed": "four"
+   }
+  },
+  "title": "Every crush makes 4 more balls | Physics sim",
+  "description": "Crush one ball, get four. Watch the count explode. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "What should the press crush next? 👇",
+  "duration": 14.22,
+  "file": "out/2026-11-23/2026-11-23-02-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-02-crusher.mp4",
+  "size_bytes": 22721007,
+  "score": 0.627,
+  "metrics": {
+   "N": 82,
+   "finale_s": 12.0,
+   "n0": 49,
+   "crushed": 11
+  },
+  "render_s": 15.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-02-crusher.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Crush every single ball",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -23.5,
+    "duration_ok": true,
+    "duration": 14.22,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.49,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "1 Lundi 23/Every crush makes 4 more balls 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-03-lane_race",
+  "mechanic": "lane_race",
+  "seed": 73279722,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "root": 50,
+   "mult": 3,
+   "add": 3,
+   "s": 5,
+   "nb": 5,
+   "growth": 2.1500000000000004,
+   "r": 8.326911089710613,
+   "rm": "×3",
+   "ra": "+3",
+   "left_mult": true,
+   "color_mult": "ORANGE",
+   "color_add": "BLUE",
+   "gravity": 1306.8073006253776,
+   "bounce_h": 126.97941636016378,
+   "hp_scale": 8.445825005787457,
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "trails": 3,
+   "sfx": "soft:bloop",
+   "growth_used": 2.147,
+   "hp_scale_used": 4.2467035592480595,
+   "sub_seed": 73295560,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": -12,
+    "reverb": 0.20820384956913207,
+    "bed_bpm": 108,
+    "bed": "four"
+   }
+  },
+  "title": "Multiply or add? Pick a lane! | Satisfying",
+  "description": "One lane multiplies, the other adds. Every hit chips a barrier. #shorts #simulation #satisfying #exponential",
+  "first_comment": "Multiply or add: which one would you bet on next time? 👇",
+  "duration": 14.22,
+  "file": "out/2026-11-23/2026-11-23-03-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-03-lane_race.mp4",
+  "size_bytes": 22724461,
+  "score": 0.845,
+  "metrics": {
+   "finale_s": 12.0,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.1,
+   "leader_changes": 1,
+   "balls": 98
+  },
+  "render_s": 22.0,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-03-lane_race.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Multiply or add: who wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 204,
+    "mean_db": -22.2,
+    "duration_ok": true,
+    "duration": 14.22,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.14,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "1 Lundi 23/Multiply or add Pick a lane 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-04-color_escape",
+  "mechanic": "color_escape",
+  "seed": 73273724,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "colors": [
+    "CYAN",
+    "YELLOW",
+    "GREEN",
+    "PURPLE",
+    "PINK"
+   ],
+   "root": 62,
+   "start": 2,
+   "rad": 17.391838417163676,
+   "gravity": 0.0,
+   "speed": 645.7213437680895,
+   "gap_half": 0.1785677590173958,
+   "omega": -0.7369637357695747,
+   "trails": 3,
+   "cap": 19,
+   "title_idx": 3,
+   "overlay_idx": 3,
+   "sfx": "soft:felt",
+   "sound": {
+    "inst": "felt",
+    "scale": "japan",
+    "shift": 12,
+    "reverb": 0.18249304830812194,
+    "bed_bpm": 107,
+    "bed": "boom"
+   }
+  },
+  "title": "Pick your color before it starts! | Simulation",
+  "description": "Every escape spawns two more balls of the same color. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Which color did you pick? 👇",
+  "duration": 14.57,
+  "file": "out/2026-11-23/2026-11-23-04-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-04-color_escape.mp4",
+  "size_bytes": 23343111,
+  "score": 0.518,
+  "metrics": {
+   "N": 6,
+   "winner": "YELLOW",
+   "margin": 3,
+   "leader_changes": 5,
+   "late": 0.72,
+   "finale_s": 12.37,
+   "max_balls": 19
+  },
+  "render_s": 19.7,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-04-color_escape.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Your color wins? Watch.",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 204,
+    "mean_db": -18.1,
+    "duration_ok": true,
+    "duration": 14.57,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.25,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  },
+  "drive_file": "1 Lundi 23/Pick your color before it starts 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-23-05-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 73272727,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "color": "PINK",
+   "root": 59,
+   "r0": 17.141182596225605,
+   "growth": 10.971360589099849,
+   "gravity": 1139.2072729891663,
+   "speed": 993.7941823659621,
+   "jitter": 0.13181102056552466,
+   "gap_half": 0.3889866920586508,
+   "omega": -0.9749601328558097,
+   "trails": 5,
+   "title": "How many bounces to fill the ring?",
+   "overlay": "Fill it?",
+   "sfx": "soft:musicbox",
+   "sub_seed": 73288565,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.19612898686647673,
+    "bed_bpm": 118,
+    "bed": "boom"
+   }
+  },
+  "title": "How many bounces to fill the ring? | Physics sim",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "How many bounces did you guess? 🤔",
+  "duration": 13.57,
+  "file": "out/2026-11-23/2026-11-23-05-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-05-grow_ball.mp4",
+  "size_bytes": 21807884,
+  "score": 0.968,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 35,
+   "finale_s": 11.37,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 16.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-05-grow_ball.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "1 bounce = bigger ball",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.1,
+    "duration_ok": true,
+    "duration": 13.57,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.27,
+    "first_frame_not_black": true,
+    "size_mb": 21.8
+   }
+  },
+  "drive_file": "1 Lundi 23/How many bounces to fill the ring 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-06-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 73277721,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "root": 58,
+   "n": 8,
+   "r_in": 82.6594976465134,
+   "color": "BLUE",
+   "gravity": 1009.9265402825815,
+   "speed": 666.5198502657796,
+   "jitter": 0.08552118066651773,
+   "gap": 0.3862166457745321,
+   "omega": 1.4396536337137966,
+   "hue0": 0.37803881835683506,
+   "alt": true,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 10,
+   "r0": 18.70517156305638,
+   "objects": "cats",
+   "cat_level": 7,
+   "sfx": "soft:kalimba",
+   "gap_scale": 1.9810814660000002,
+   "sub_seed": 73348992,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.20102078493768583,
+    "bed_bpm": 106,
+    "bed": "four"
+   }
+  },
+  "title": "Can it escape 8 rings? | Satisfying",
+  "description": "One ball, 8 spinning rings, one gap each. #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Should the next one have 16 rings? 👇",
+  "duration": 14.1,
+  "file": "out/2026-11-23/2026-11-23-06-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-06-rings_escape.mp4",
+  "size_bytes": 22601922,
+  "score": 0.965,
+  "metrics": {
+   "finale_s": 11.88,
+   "n": 8,
+   "bounces": 19,
+   "last_wait": 4.57,
+   "max_wait": 4.57
+  },
+  "render_s": 16.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-06-rings_escape.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Escape all 8 rings",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -20.7,
+    "duration_ok": true,
+    "duration": 14.1,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.7,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "1 Lundi 23/Can it escape 8 rings 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-07-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 73272720,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "color": "RED",
+   "root": 55,
+   "r0": 21.96884809545821,
+   "growth": 8.295770128357551,
+   "gravity": 1952.1799546055868,
+   "speed": 1386.3907946923287,
+   "jitter": 0.11729230177050952,
+   "gap_half": 0.32925704888557195,
+   "omega": -1.0622450440567615,
+   "trails": 6,
+   "objects": "cats",
+   "cat_level": 6,
+   "title": "Every bounce makes it bigger...",
+   "overlay": "",
+   "sfx": "soft:marimba",
+   "sub_seed": 73296477,
+   "sound": {
+    "inst": "marimba",
+    "scale": "major",
+    "shift": 0,
+    "reverb": 0.1263791331676109,
+    "bed_bpm": 109,
+    "bed": "half"
+   }
+  },
+  "title": "Every bounce makes it bigger... | Simulation",
+  "description": "Every bounce adds a little size. Watch till the end! #shorts #simulation #satisfying #physics",
+  "first_comment": "Rate this chonky cat from 1 to 10 🐱👇",
+  "duration": 13.77,
+  "file": "out/2026-11-23/2026-11-23-07-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-07-grow_ball.mp4",
+  "size_bytes": 22061216,
+  "score": 0.98,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 46,
+   "finale_s": 11.57,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 38.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-07-grow_ball.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Will it fill the circle?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -19.8,
+    "duration_ok": true,
+    "duration": 13.77,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.3,
+    "first_frame_not_black": true,
+    "size_mb": 22.1
+   }
+  },
+  "drive_file": "1 Lundi 23/Every bounce makes it bigger 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-23-08-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 73275720,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "ramp": 2,
+   "root": 58,
+   "mother_r": 35.401510440520426,
+   "rad": 14.326180650792567,
+   "gravity": 2000.0,
+   "speed": 891.5866398740504,
+   "jitter": 0.0962298184620471,
+   "trails": 0,
+   "title_idx": 2,
+   "overlay_idx": 3,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": 0,
+    "reverb": 0.24535347254027234,
+    "bed_bpm": 113,
+    "bed": "boom"
+   }
+  },
+  "title": "1 bounce = 1 new ball. 64 incoming? | Physics sim",
+  "description": "Every time the white ball bounces, a new ball appears. #shorts #simulation #satisfying #physics",
+  "first_comment": "How long did you think it would take to hit 64? ⏱️👇",
+  "duration": 14.83,
+  "file": "out/2026-11-23/2026-11-23-08-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-08-bounce_spawn.mp4",
+  "size_bytes": 23726044,
+  "score": 0.949,
+  "metrics": {
+   "N": 64,
+   "finale_s": 12.63,
+   "gravity": 2000.0
+  },
+  "render_s": 20.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-08-bounce_spawn.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Watch it hit 64",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -20.7,
+    "duration_ok": true,
+    "duration": 14.83,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.74,
+    "first_frame_not_black": true,
+    "size_mb": 23.7
+   }
+  },
+  "drive_file": "1 Lundi 23/1 bounce = 1 new ball 64 incoming 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-23-09-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 73280723,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "song": "beat",
+   "beat_style": "trap",
+   "beat_seed": 220905635,
+   "r": 25.601569884567585,
+   "step": 186.87274988838084,
+   "h_max": 381.7220673314593,
+   "title_idx": 2,
+   "overlay_idx": 0,
+   "trails": 8,
+   "sfx": "soft:bloop",
+   "bpm": 149.4,
+   "gravity": 12000,
+   "notes": 42,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.21762175489983465,
+    "bed_bpm": 121,
+    "bed": "four"
+   }
+  },
+  "title": "Wait for the beat drop 🔥 | Satisfying",
+  "description": "A bouncing ball plays a famous melody, note by note. #shorts #simulation #satisfying #music",
+  "first_comment": "Should I make a full song with this beat? 👇",
+  "duration": 14.87,
+  "file": "out/2026-11-23/2026-11-23-09-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-09-melody_bounce.mp4",
+  "size_bytes": 23195795,
+  "score": 0.955,
+  "metrics": {
+   "finale_s": 12.65,
+   "song": "trap",
+   "notes": 42,
+   "gravity": 12000
+  },
+  "render_s": 18.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-09-melody_bounce.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "1 bounce = 1 note",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.3,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.1,
+    "duration_ok": true,
+    "duration": 14.87,
+    "no_dead_time": true,
+    "longest_still_s": 0.5,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.2
+   }
+  },
+  "drive_file": "1 Lundi 23/Wait for the beat drop 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-23-10-strings",
+  "mechanic": "strings",
+  "seed": 73278723,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 52,
+   "k": 3,
+   "names": [
+    "BLUE",
+    "GREEN",
+    "CYAN"
+   ],
+   "r0": 24.3596566551483,
+   "gravity": 941.4378815450683,
+   "speed": 556.804966676141,
+   "jitter": 0.05272136072239143,
+   "start": 3,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 2,
+   "overlay_idx": 0,
+   "trails": 6,
+   "objects": "cats",
+   "cat_levels": [
+    7,
+    2,
+    5
+   ],
+   "sfx": "soft:felt",
+   "sub_seed": 73286642,
+   "sound": {
+    "inst": "felt",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.1923956622717484,
+    "bed_bpm": 113,
+    "bed": "half"
+   }
+  },
+  "title": "Cut the strings! Which cat survives? | Simulation",
+  "description": "Every bounce ties a string. Touch a string and it snaps. Last one with strings wins. #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "That last cut was so close... who were you rooting for? 👀",
+  "duration": 13.53,
+  "file": "out/2026-11-23/2026-11-23-10-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-23/2026-11-23-10-strings.mp4",
+  "size_bytes": 21703538,
+  "score": 0.502,
+  "metrics": {
+   "finale_s": 11.32,
+   "winner": "GINGER",
+   "leader_changes": 7,
+   "peak": 5,
+   "final": 2
+  },
+  "render_s": 15.0,
+  "fps": 60,
+  "scheduled_at": "2026-11-23T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-23/qc/2026-11-23-10-strings.jpg",
+  "created": "2026-11-23",
+  "retention": {
+   "hook": "Pick one. Don't lose it.",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -20.4,
+    "duration_ok": true,
+    "duration": 13.53,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.31,
+    "first_frame_not_black": true,
+    "size_mb": 21.7
+   }
+  },
+  "drive_file": "1 Lundi 23/Cut the strings Which cat survives 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-01-color_escape",
+  "mechanic": "color_escape",
+  "seed": 11977787,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "colors": [
+    "PURPLE",
+    "GREEN",
+    "CYAN",
+    "YELLOW",
+    "BLUE"
+   ],
+   "root": 57,
+   "start": 2,
+   "rad": 15.850519450771088,
+   "gravity": 500.0,
+   "speed": 828.4188635072269,
+   "gap_half": 0.2584252620069432,
+   "omega": 0.9647145882844707,
+   "trails": 6,
+   "cap": 12,
+   "title_idx": 0,
+   "overlay_idx": 2,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": -12,
+    "reverb": 0.15625108434047358,
+    "bed_bpm": 107,
+    "bed": "four"
+   }
+  },
+  "title": "Which color escapes first? | Simulation",
+  "description": "A rotating gap, a few colors, one winner. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Team Blue or not? Drop your color below 👇",
+  "duration": 15.12,
+  "file": "out/2026-11-24/2026-11-24-01-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-01-color_escape.mp4",
+  "size_bytes": 24154694,
+  "score": 0.96,
+  "metrics": {
+   "N": 7,
+   "winner": "BLUE",
+   "margin": 1,
+   "leader_changes": 5,
+   "late": 1.0,
+   "finale_s": 12.92,
+   "max_balls": 23
+  },
+  "render_s": 23.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-01-color_escape.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "5 colors. 1 exit.",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -20.5,
+    "duration_ok": true,
+    "duration": 15.12,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.64,
+    "first_frame_not_black": true,
+    "size_mb": 24.2
+   }
+  },
+  "drive_file": "2 Mardi 24/Which color escapes first 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-02-crusher",
+  "mechanic": "crusher",
+  "seed": 11980786,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 58,
+   "colors": [
+    "PINK",
+    "CYAN",
+    "ORANGE"
+   ],
+   "fill": 0.35797868576261055,
+   "r0": 36.04780137733074,
+   "levels": 3,
+   "crush": 7.455284487563029,
+   "t_full": 11.518202345715057,
+   "curve": 1.0494392173537894,
+   "speed": 249.40587695191618,
+   "wait": 0.2814194973279597,
+   "lift": 148.9962196897579,
+   "gravity": 1600.0,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "sfx": "soft:marimba",
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.18476482203729194,
+    "bed_bpm": 103,
+    "bed": "four"
+   }
+  },
+  "title": "Can the press go all the way down? | Physics sim",
+  "description": "Every ball the press crushes splits into 4 smaller ones. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "Guess how long to 158 balls! ⏱️👇",
+  "duration": 13.97,
+  "file": "out/2026-11-24/2026-11-24-02-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-02-crusher.mp4",
+  "size_bytes": 22363879,
+  "score": 0.623,
+  "metrics": {
+   "N": 79,
+   "finale_s": 11.75,
+   "n0": 46,
+   "crushed": 11
+  },
+  "render_s": 14.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-02-crusher.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "How deep can it go?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -24.1,
+    "duration_ok": true,
+    "duration": 13.97,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.84,
+    "first_frame_not_black": true,
+    "size_mb": 22.4
+   }
+  },
+  "drive_file": "2 Mardi 24/Can the press go all the way down 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-24-03-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 11976793,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "color": "PURPLE",
+   "root": 63,
+   "r0": 102.71570685209458,
+   "growth": 0.9930134939038037,
+   "gravity": 1911.8521997970088,
+   "speed": 1144.754500096083,
+   "jitter": 0.06280068018532782,
+   "gap_half": 0.4346300513426822,
+   "omega": -0.7686159925385875,
+   "trails": 6,
+   "title": "Can it escape before it's too big?",
+   "overlay": "Out?",
+   "sfx": "soft:bloop",
+   "sub_seed": 12016388,
+   "sound": {
+    "inst": "bloop",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.13146167158256028,
+    "bed_bpm": 98,
+    "bed": "four"
+   }
+  },
+  "title": "Can it escape before it's too big? | Satisfying",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "Be honest, did you call it before the end? 👀",
+  "duration": 13.98,
+  "file": "out/2026-11-24/2026-11-24-03-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-03-grow_ball.mp4",
+  "size_bytes": 22424619,
+  "score": 0.996,
+  "metrics": {
+   "outcome": "escaped",
+   "bounces": 30,
+   "finale_s": 11.78,
+   "too_big_s": null,
+   "escape_margin": 0.23247466013580775
+  },
+  "render_s": 18.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-03-grow_ball.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Escape before it's too big",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -22.3,
+    "duration_ok": true,
+    "duration": 13.98,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.9,
+    "first_frame_not_black": true,
+    "size_mb": 22.4
+   }
+  },
+  "drive_file": "2 Mardi 24/Can it escape before it's too big 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-04-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 11979786,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "ramp": 0,
+   "root": 65,
+   "mother_r": 31.205615298327743,
+   "rad": 12.65980230149619,
+   "gravity": 0.0,
+   "speed": 1015.6683677267941,
+   "jitter": 0.10657489731516703,
+   "trails": 0,
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "sfx": "soft:musicbox",
+   "sound": {
+    "inst": "musicbox",
+    "scale": "minor_penta",
+    "shift": -12,
+    "reverb": 0.18940820397770325,
+    "bed_bpm": 99,
+    "bed": "four"
+   }
+  },
+  "title": "Will it hit 50 balls? | Simulation",
+  "description": "A single spawner ball and a lot of bounces. #shorts #simulation #satisfying #physics",
+  "first_comment": "Watch it again and count the bounces 👀👇",
+  "duration": 14.22,
+  "file": "out/2026-11-24/2026-11-24-04-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-04-bounce_spawn.mp4",
+  "size_bytes": 22773192,
+  "score": 0.992,
+  "metrics": {
+   "N": 50,
+   "finale_s": 12.02,
+   "gravity": 0.0
+  },
+  "render_s": 19.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-04-bounce_spawn.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Watch it hit 50",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -18.9,
+    "duration_ok": true,
+    "duration": 14.22,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.72,
+    "first_frame_not_black": true,
+    "size_mb": 22.8
+   }
+  },
+  "drive_file": "2 Mardi 24/Will it hit 50 balls 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-24-05-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 11981785,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "root": 60,
+   "n": 8,
+   "r_in": 83.32834050186025,
+   "color": "RED",
+   "gravity": 1282.0541216550973,
+   "speed": 899.5556809830397,
+   "jitter": 0.12211698533783569,
+   "gap": 0.3899643732671916,
+   "omega": 1.421299303053626,
+   "hue0": 0.9599857256691172,
+   "alt": false,
+   "title_idx": 1,
+   "overlay_idx": 3,
+   "trails": 10,
+   "r0": 18.666951971322273,
+   "objects": "cats",
+   "cat_level": 8,
+   "sfx": "soft:felt",
+   "gap_scale": 1.3754,
+   "sub_seed": 12013461,
+   "sound": {
+    "inst": "felt",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.20530137921190567,
+    "bed_bpm": 104,
+    "bed": "four"
+   }
+  },
+  "title": "Will the ball escape? | Physics sim",
+  "description": "Spinning rings, tiny gaps, and a very determined ball. #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Should the next one have 16 rings? 👇",
+  "duration": 13.82,
+  "file": "out/2026-11-24/2026-11-24-05-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-05-rings_escape.mp4",
+  "size_bytes": 22165076,
+  "score": 0.942,
+  "metrics": {
+   "finale_s": 11.6,
+   "n": 8,
+   "bounces": 26,
+   "last_wait": 5.35,
+   "max_wait": 5.35
+  },
+  "render_s": 20.7,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-05-rings_escape.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "8 rings. 1 ball.",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -21.2,
+    "duration_ok": true,
+    "duration": 13.82,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.78,
+    "first_frame_not_black": true,
+    "size_mb": 22.2
+   }
+  },
+  "drive_file": "2 Mardi 24/Will the ball escape 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-06-lane_race",
+  "mechanic": "lane_race",
+  "seed": 11983785,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 50,
+   "mult": 2,
+   "add": 2,
+   "s": 6,
+   "nb": 6,
+   "growth": 2.2,
+   "r": 9.644610864306767,
+   "rm": "×2",
+   "ra": "+2",
+   "left_mult": false,
+   "color_mult": "GREEN",
+   "color_add": "RED",
+   "gravity": 1441.3816204810641,
+   "bounce_h": 145.57053889798723,
+   "hp_scale": 8.889392221389878,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 2,
+   "sfx": "soft:kalimba",
+   "growth_used": 2.39,
+   "hp_scale_used": 1.3113420149600696,
+   "sub_seed": 12047137,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.16125509531563303,
+    "bed_bpm": 124,
+    "bed": "four"
+   }
+  },
+  "title": "×2 or +2: which lane wins? | Satisfying",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Did you pick ×2 or +2? 👇",
+  "duration": 14.45,
+  "file": "out/2026-11-24/2026-11-24-06-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-06-lane_race.mp4",
+  "size_bytes": 23125549,
+  "score": 0.736,
+  "metrics": {
+   "finale_s": 12.23,
+   "winner": "×2",
+   "underdog_won": true,
+   "margin": 0.01,
+   "leader_changes": 0,
+   "balls": 48
+  },
+  "render_s": 20.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-06-lane_race.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Multiply or add: who wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -18.5,
+    "duration_ok": true,
+    "duration": 14.45,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.18,
+    "first_frame_not_black": true,
+    "size_mb": 23.1
+   }
+  },
+  "drive_file": "2 Mardi 24/x2 or +2 which lane wins 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-07-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 11976791,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "color": "YELLOW",
+   "root": 58,
+   "r0": 89.1662506205349,
+   "growth": 2.5195666899971187,
+   "gravity": 2368.980917762912,
+   "speed": 959.8859340650895,
+   "jitter": 0.09140871671099712,
+   "gap_half": 0.3705657190857196,
+   "omega": -0.9429860405316794,
+   "trails": 8,
+   "title": "Escape or get trapped?",
+   "overlay": "",
+   "sfx": "soft:bloop",
+   "sub_seed": 12087657,
+   "sound": {
+    "inst": "bloop",
+    "scale": "penta",
+    "shift": 0,
+    "reverb": 0.19788289101080436,
+    "bed_bpm": 109,
+    "bed": "boom"
+   }
+  },
+  "title": "Escape or get trapped? | Simulation",
+  "description": "Every bounce adds a little size. Watch till the end! #shorts #simulation #satisfying #physics",
+  "first_comment": "Be honest, did you call it before the end? 👀",
+  "duration": 14.08,
+  "file": "out/2026-11-24/2026-11-24-07-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-07-grow_ball.mp4",
+  "size_bytes": 22567913,
+  "score": 0.999,
+  "metrics": {
+   "outcome": "trapped",
+   "bounces": 24,
+   "finale_s": 11.88,
+   "too_big_s": 11.88,
+   "escape_margin": null
+  },
+  "render_s": 18.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-07-grow_ball.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Escape before it's too big",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -22.3,
+    "duration_ok": true,
+    "duration": 14.08,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.54,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "2 Mardi 24/Escape or get trapped 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-08-strings",
+  "mechanic": "strings",
+  "seed": 11982786,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "root": 57,
+   "k": 3,
+   "names": [
+    "BLUE",
+    "YELLOW",
+    "CYAN"
+   ],
+   "r0": 27.685819234907257,
+   "gravity": 840.9873022005534,
+   "speed": 456.8692725100464,
+   "jitter": 0.1529251584480552,
+   "start": 4,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "trails": 5,
+   "objects": "cats",
+   "cat_levels": [
+    2,
+    8,
+    3
+   ],
+   "sfx": "soft:marimba",
+   "sub_seed": 12061976,
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.14277803511490914,
+    "bed_bpm": 123,
+    "bed": "four"
+   }
+  },
+  "title": "Pick a cat. Who survives? | Physics sim",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Which cat should fight next time? 🐱👇",
+  "duration": 15.67,
+  "file": "out/2026-11-24/2026-11-24-08-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-08-strings.mp4",
+  "size_bytes": 25056823,
+  "score": 0.586,
+  "metrics": {
+   "finale_s": 13.45,
+   "winner": "GINGER",
+   "leader_changes": 4,
+   "peak": 11,
+   "final": 3
+  },
+  "render_s": 22.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-08-strings.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Pick one before it starts",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.0,
+    "duration_ok": true,
+    "duration": 15.67,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.41,
+    "first_frame_not_black": true,
+    "size_mb": 25.1
+   }
+  },
+  "drive_file": "2 Mardi 24/Pick a cat Who survives 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-24-09-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 11978786,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "objects": "cats",
+   "root": 63,
+   "r0": 23.47909785017051,
+   "ratio": 1.2779714200975294,
+   "gravity": 879.3480175371344,
+   "spawn0": 0.22020119017737094,
+   "spawn1": 0.14477822459183817,
+   "p_levels": [
+    0.5,
+    0.3,
+    0.2
+   ],
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "trails": 0,
+   "chad": true,
+   "sfx": "soft:bloop",
+   "chad_level": 6,
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": -12,
+    "reverb": 0.14958195700341023,
+    "bed_bpm": 111,
+    "bed": "half"
+   }
+  },
+  "title": "Merge cats until the Chad Cat? | Satisfying",
+  "description": "From tiny kitten to King Cat, one merge at a time. #shorts #simulation #satisfying #cat",
+  "first_comment": "Rate Chad Cat's biceps from 1 to 10 💪👇",
+  "duration": 14.1,
+  "file": "out/2026-11-24/2026-11-24-09-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-09-merge_balls.mp4",
+  "size_bytes": 22563534,
+  "score": 0.912,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 6,
+   "lmax": 8,
+   "finale_s": 11.9,
+   "score": 376
+  },
+  "render_s": 16.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-09-merge_balls.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "2 same = 1 bigger",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -22.2,
+    "duration_ok": true,
+    "duration": 14.1,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.4,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "2 Mardi 24/Merge cats until the Chad Cat 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-24-10-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 11984790,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "song": "jingle",
+   "bpm": 113.01103052381045,
+   "r": 28.98717459038312,
+   "step": 172.0691100694331,
+   "h_max": 411.80715590937876,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 6,
+   "sfx": "soft:musicbox",
+   "gravity": 4565,
+   "notes": 18,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.13605882946032236,
+    "bed_bpm": 113,
+    "bed": "half"
+   }
+  },
+  "title": "Can you guess the song? | Simulation",
+  "description": "Perfect timing: each bounce lands exactly on the beat. #shorts #simulation #satisfying #music",
+  "first_comment": "Did you guess it before the end? 👇",
+  "duration": 14.7,
+  "file": "out/2026-11-24/2026-11-24-10-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-10-melody_bounce.mp4",
+  "size_bytes": 22934476,
+  "score": 0.805,
+  "metrics": {
+   "finale_s": 12.48,
+   "song": "jingle",
+   "notes": 18,
+   "gravity": 4565
+  },
+  "render_s": 11.2,
+  "fps": 60,
+  "scheduled_at": null,
+  "metricool_id": null,
+  "status": "qc_failed",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-10-melody_bounce.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Can you guess the song?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.3,
+    "audio": true,
+    "audio_kbps": 195,
+    "mean_db": -18.8,
+    "duration_ok": true,
+    "duration": 14.7,
+    "no_dead_time": false,
+    "longest_still_s": 1.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  }
+ },
+ {
+  "id": "2026-11-25-01-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 22622993,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "objects": "planets",
+   "root": 55,
+   "r0": 25.310656539427395,
+   "ratio": 1.241882781662488,
+   "gravity": 681.8944848403636,
+   "spawn0": 0.3065084637628768,
+   "spawn1": 0.1535389340981953,
+   "p_levels": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "title_idx": 3,
+   "overlay_idx": 1,
+   "trails": 0,
+   "chad": false,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "penta",
+    "shift": 0,
+    "reverb": 0.1862131307885479,
+    "bed_bpm": 100,
+    "bed": "boom"
+   }
+  },
+  "title": "Will it reach Neptune? | Simulation",
+  "description": "From the Moon to the Sun, one merge at a time. #shorts #simulation #satisfying #planets",
+  "first_comment": "Did you think it would reach Neptune? 👇",
+  "duration": 12.98,
+  "file": "out/2026-11-25/2026-11-25-01-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-01-merge_balls.mp4",
+  "size_bytes": 20813352,
+  "score": 0.794,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 5,
+   "lmax": 9,
+   "finale_s": 10.78,
+   "score": 168
+  },
+  "render_s": 19.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-01-merge_balls.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Will it reach Neptune?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -22.8,
+    "duration_ok": true,
+    "duration": 12.98,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.29,
+    "first_frame_not_black": true,
+    "size_mb": 20.8
+   }
+  },
+  "drive_file": "3 Mercredi 25/Will it reach Neptune 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-25-02-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 22620993,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "color": "BLUE",
+   "root": 63,
+   "r0": 104.47622863724695,
+   "growth": 0.8400932051525054,
+   "gravity": 2312.32430792178,
+   "speed": 1286.0411477211753,
+   "jitter": 0.08265129327988718,
+   "gap_half": 0.4303376586757953,
+   "omega": 1.0755461713976975,
+   "trails": 5,
+   "title": "Escape or get trapped?",
+   "overlay": "",
+   "sfx": "soft:bloop",
+   "sub_seed": 22636831,
+   "sound": {
+    "inst": "bloop",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.2676018111325165,
+    "bed_bpm": 100,
+    "bed": "boom"
+   }
+  },
+  "title": "Escape or get trapped? | Physics sim",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "Escape or stuck... what was your guess? 🤔",
+  "duration": 14.13,
+  "file": "out/2026-11-25/2026-11-25-02-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-02-grow_ball.mp4",
+  "size_bytes": 22636211,
+  "score": 0.997,
+  "metrics": {
+   "outcome": "escaped",
+   "bounces": 27,
+   "finale_s": 11.93,
+   "too_big_s": null,
+   "escape_margin": 0.2565679282772537
+  },
+  "render_s": 17.9,
+  "fps": 60,
+  "scheduled_at": null,
+  "metricool_id": null,
+  "status": "qc_failed",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-02-grow_ball.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Watch till the very end",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -21.2,
+    "duration_ok": true,
+    "duration": 14.13,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": false,
+    "loop_err": 2.06,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  }
+ },
+ {
+  "id": "2026-11-25-03-strings",
+  "mechanic": "strings",
+  "seed": 22626998,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "root": 56,
+   "k": 3,
+   "names": [
+    "PURPLE",
+    "YELLOW",
+    "GREEN"
+   ],
+   "r0": 29.839946121618716,
+   "gravity": 809.1740935226347,
+   "speed": 481.2810096123681,
+   "jitter": 0.1404644511384125,
+   "start": 4,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 2,
+   "overlay_idx": 3,
+   "trails": 4,
+   "objects": "cats",
+   "cat_levels": [
+    7,
+    8,
+    3
+   ],
+   "sfx": "soft:musicbox",
+   "sub_seed": 22737864,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.16119022595292445,
+    "bed_bpm": 103,
+    "bed": "half"
+   }
+  },
+  "title": "Cut the strings! Which cat survives? | Satisfying",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Who did you pick before it started? 👇",
+  "duration": 14.23,
+  "file": "out/2026-11-25/2026-11-25-03-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-03-strings.mp4",
+  "size_bytes": 22774362,
+  "score": 0.529,
+  "metrics": {
+   "finale_s": 12.02,
+   "winner": "SLEEPY CHONK",
+   "leader_changes": 7,
+   "peak": 11,
+   "final": 1
+  },
+  "render_s": 18.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-03-strings.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Cut a string, lose a life",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.0,
+    "duration_ok": true,
+    "duration": 14.23,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.46,
+    "first_frame_not_black": true,
+    "size_mb": 22.8
+   }
+  },
+  "drive_file": "3 Mercredi 25/Cut the strings Which cat survives 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-25-04-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 22625996,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "root": 59,
+   "n": 7,
+   "r_in": 73.27586569831996,
+   "color": "YELLOW",
+   "gravity": 1136.1482657490478,
+   "speed": 718.5633167992088,
+   "jitter": 0.10068064722278736,
+   "gap": 0.40421385773089624,
+   "omega": 1.310807800353352,
+   "hue0": 0.19653839783354576,
+   "alt": false,
+   "title_idx": 0,
+   "overlay_idx": 3,
+   "trails": 7,
+   "r0": 18.0,
+   "sfx": "soft:kalimba",
+   "gap_scale": 1.2859895043731782,
+   "sub_seed": 22657672,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.1409655404692477,
+    "bed_bpm": 98,
+    "bed": "half"
+   }
+  },
+  "title": "Can it escape 7 rings? | Simulation",
+  "description": "Every ring it escapes shatters. Can it get out? #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Should the next one have 14 rings? 👇",
+  "duration": 13.72,
+  "file": "out/2026-11-25/2026-11-25-04-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-04-rings_escape.mp4",
+  "size_bytes": 21977021,
+  "score": 0.933,
+  "metrics": {
+   "finale_s": 11.5,
+   "n": 7,
+   "bounces": 26,
+   "last_wait": 3.77,
+   "max_wait": 3.77
+  },
+  "render_s": 17.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-04-rings_escape.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Escape all 7 rings",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -20.9,
+    "duration_ok": true,
+    "duration": 13.72,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.71,
+    "first_frame_not_black": true,
+    "size_mb": 22.0
+   }
+  },
+  "drive_file": "3 Mercredi 25/Can it escape 7 rings 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-05-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 22620996,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "color": "LIME",
+   "root": 62,
+   "r0": 29.213780757362624,
+   "growth": 8.324668077673616,
+   "gravity": 1782.0751485774972,
+   "speed": 1246.2625745305916,
+   "jitter": 0.054426732790172495,
+   "gap_half": 0.3681269016740903,
+   "omega": 1.3680654978033477,
+   "trails": 5,
+   "title": "Can it fill the circle?",
+   "overlay": "Full?",
+   "sfx": "soft:marimba",
+   "sub_seed": 22644753,
+   "sound": {
+    "inst": "marimba",
+    "scale": "dorian",
+    "shift": -12,
+    "reverb": 0.25816202475464556,
+    "bed_bpm": 108,
+    "bed": "half"
+   }
+  },
+  "title": "Can it fill the circle? | Physics sim",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "How many bounces did you guess? 🤔",
+  "duration": 14.27,
+  "file": "out/2026-11-25/2026-11-25-05-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-05-grow_ball.mp4",
+  "size_bytes": 22891010,
+  "score": 0.99,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 45,
+   "finale_s": 12.07,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 16.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-05-grow_ball.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Will it fill the circle?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.0,
+    "duration_ok": true,
+    "duration": 14.27,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.62,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  },
+  "drive_file": "3 Mercredi 25/Can it fill the circle 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-06-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 22628996,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "song": "beat",
+   "beat_style": "trap",
+   "beat_seed": 881192473,
+   "r": 30.630338916767187,
+   "step": 215.67587029534502,
+   "h_max": 446.19150988929107,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 6,
+   "sfx": "soft:felt",
+   "bpm": 145.1,
+   "gravity": 12000,
+   "notes": 48,
+   "sound": {
+    "inst": "felt",
+    "scale": "penta",
+    "shift": 0,
+    "reverb": 0.12497894744652041,
+    "bed_bpm": 103,
+    "bed": "half"
+   }
+  },
+  "title": "This ball makes a beat 🔥 | Satisfying",
+  "description": "Perfect timing: each bounce lands exactly on the beat. #shorts #simulation #satisfying #music",
+  "first_comment": "Did the drop hit? 🔥👇",
+  "duration": 15.0,
+  "file": "out/2026-11-25/2026-11-25-06-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-06-melody_bounce.mp4",
+  "size_bytes": 23382821,
+  "score": 0.947,
+  "metrics": {
+   "finale_s": 12.79,
+   "song": "trap",
+   "notes": 48,
+   "gravity": 12000
+  },
+  "render_s": 18.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-06-melody_bounce.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Wait for the drop...",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.3,
+    "audio": true,
+    "audio_kbps": 196,
+    "mean_db": -19.0,
+    "duration_ok": true,
+    "duration": 15.0,
+    "no_dead_time": true,
+    "longest_still_s": 0.4,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.4
+   }
+  },
+  "drive_file": "3 Mercredi 25/This ball makes a beat 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-07-crusher",
+  "mechanic": "crusher",
+  "seed": 22624994,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 51,
+   "colors": [
+    "PURPLE",
+    "PINK",
+    "CYAN",
+    "YELLOW",
+    "GREEN"
+   ],
+   "fill": 0.36164480715180375,
+   "r0": 33.53256885380142,
+   "levels": 3,
+   "crush": 8.193046296066731,
+   "t_full": 11.315477898504142,
+   "curve": 0.9882066834750016,
+   "speed": 278.7837661288289,
+   "wait": 0.30147274630357174,
+   "lift": 171.98561371252185,
+   "gravity": 1600.0,
+   "title_idx": 0,
+   "overlay_idx": 2,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": -12,
+    "reverb": 0.14452110166082272,
+    "bed_bpm": 97,
+    "bed": "four"
+   }
+  },
+  "title": "Every crush makes 4 more balls | Simulation",
+  "description": "Crush one ball, get four. Watch the count explode. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "What should the press crush next? 👇",
+  "duration": 14.18,
+  "file": "out/2026-11-25/2026-11-25-07-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-07-crusher.mp4",
+  "size_bytes": 22692751,
+  "score": 0.628,
+  "metrics": {
+   "N": 80,
+   "finale_s": 11.97,
+   "n0": 54,
+   "crushed": 8
+  },
+  "render_s": 14.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-07-crusher.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "1 crush = 4 balls",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -23.5,
+    "duration_ok": true,
+    "duration": 14.18,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.82,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "3 Mercredi 25/Every crush makes 4 more balls 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-25-08-lane_race",
+  "mechanic": "lane_race",
+  "seed": 22627994,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "root": 50,
+   "mult": 3,
+   "add": 1,
+   "s": 6,
+   "nb": 5,
+   "growth": 1.71,
+   "r": 8.817743024876515,
+   "rm": "×3",
+   "ra": "+1",
+   "left_mult": true,
+   "color_mult": "RED",
+   "color_add": "GREEN",
+   "gravity": 1316.4235242308082,
+   "bounce_h": 118.22197390485242,
+   "hp_scale": 11.069737077584502,
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "trails": 3,
+   "sfx": "soft:bloop",
+   "growth_used": 1.689,
+   "hp_scale_used": 5.625474927683512,
+   "sub_seed": 22643832,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.2605592559868282,
+    "bed_bpm": 114,
+    "bed": "four"
+   }
+  },
+  "title": "Multiply or add? Pick a lane! | Physics sim",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Would 1 ball ×3 still win against 11 balls? 🤔👇",
+  "duration": 14.32,
+  "file": "out/2026-11-25/2026-11-25-08-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-08-lane_race.mp4",
+  "size_bytes": 22929735,
+  "score": 0.719,
+  "metrics": {
+   "finale_s": 12.1,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.09,
+   "leader_changes": 0,
+   "balls": 91
+  },
+  "render_s": 19.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-08-lane_race.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Can 1 ball beat 6?",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -21.5,
+    "duration_ok": true,
+    "duration": 14.32,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.18,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  },
+  "drive_file": "3 Mercredi 25/Multiply or add Pick a lane 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-09-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 22623997,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "ramp": 1,
+   "root": 56,
+   "mother_r": 32.58667262798726,
+   "rad": 15.697089573438138,
+   "gravity": 0.0,
+   "speed": 933.3631845354022,
+   "jitter": 0.1293594313788829,
+   "trails": 0,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "sfx": "soft:musicbox",
+   "sound": {
+    "inst": "musicbox",
+    "scale": "dorian",
+    "shift": 0,
+    "reverb": 0.20782230170649685,
+    "bed_bpm": 119,
+    "bed": "four"
+   }
+  },
+  "title": "How fast can it make 64 balls? | Satisfying",
+  "description": "Every time the white ball bounces, a new ball appears. #shorts #simulation #satisfying #physics",
+  "first_comment": "Watch it again and count the bounces 👀👇",
+  "duration": 14.17,
+  "file": "out/2026-11-25/2026-11-25-09-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-09-bounce_spawn.mp4",
+  "size_bytes": 22705905,
+  "score": 0.995,
+  "metrics": {
+   "N": 64,
+   "finale_s": 11.97,
+   "gravity": 0.0
+  },
+  "render_s": 13.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-09-bounce_spawn.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Can it reach 64 balls?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -20.5,
+    "duration_ok": true,
+    "duration": 14.17,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.71,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "3 Mercredi 25/How fast can it make 64 balls 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-10-color_escape",
+  "mechanic": "color_escape",
+  "seed": 22621993,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "colors": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "YELLOW",
+    "PURPLE"
+   ],
+   "root": 57,
+   "start": 2,
+   "rad": 14.109161772029758,
+   "gravity": 0.0,
+   "speed": 722.3252747047143,
+   "gap_half": 0.2200133547030443,
+   "omega": -0.7391955867641545,
+   "trails": 3,
+   "cap": 16,
+   "title_idx": 3,
+   "overlay_idx": 2,
+   "sfx": "soft:kalimba",
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.18900326546511206,
+    "bed_bpm": 98,
+    "bed": "half"
+   }
+  },
+  "title": "Pick your color before it starts! | Simulation",
+  "description": "Escape the ring, score a point, multiply. Which color did you pick? #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Team Green or not? Drop your color below 👇",
+  "duration": 12.92,
+  "file": "out/2026-11-25/2026-11-25-10-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-10-color_escape.mp4",
+  "size_bytes": 20741465,
+  "score": 0.295,
+  "metrics": {
+   "N": 6,
+   "winner": "GREEN",
+   "margin": 3,
+   "leader_changes": 2,
+   "late": 0.49,
+   "finale_s": 10.72,
+   "max_balls": 20
+  },
+  "render_s": 12.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-10-color_escape.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Your color wins? Watch.",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -18.9,
+    "duration_ok": true,
+    "duration": 12.92,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.05,
+    "first_frame_not_black": true,
+    "size_mb": 20.7
+   }
+  },
+  "drive_file": "3 Mercredi 25/Pick your color before it starts 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-01-color_escape",
+  "mechanic": "color_escape",
+  "seed": 164099088,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "colors": [
+    "CYAN",
+    "PURPLE",
+    "GREEN",
+    "BLUE"
+   ],
+   "root": 65,
+   "start": 1,
+   "rad": 14.946633682952477,
+   "gravity": 0.0,
+   "speed": 753.190146286475,
+   "gap_half": 0.2812583990656232,
+   "omega": -0.7523028913842339,
+   "trails": 6,
+   "cap": 14,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "sfx": "soft:marimba",
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": -12,
+    "reverb": 0.1401027445999529,
+    "bed_bpm": 122,
+    "bed": "half"
+   }
+  },
+  "title": "First to 7 escapes wins! | Simulation",
+  "description": "A rotating gap, a few colors, one winner. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "That finish was close! Which color were you rooting for? 🏁",
+  "duration": 13.23,
+  "file": "out/2026-11-26/2026-11-26-01-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-01-color_escape.mp4",
+  "size_bytes": 21214449,
+  "score": 0.187,
+  "metrics": {
+   "N": 7,
+   "winner": "CYAN",
+   "margin": 4,
+   "leader_changes": 2,
+   "late": 0.15,
+   "finale_s": 11.03,
+   "max_balls": 13
+  },
+  "render_s": 19.4,
+  "fps": 60,
+  "scheduled_at": null,
+  "metricool_id": null,
+  "status": "retire_mix",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-01-color_escape.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Which color wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -19.4,
+    "duration_ok": true,
+    "duration": 13.23,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.75,
+    "first_frame_not_black": true,
+    "size_mb": 21.2
+   }
+  }
+ },
+ {
+  "id": "2026-11-26-02-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 164098092,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "color": "CYAN",
+   "root": 57,
+   "r0": 29.12489331904781,
+   "growth": 7.87576005331658,
+   "gravity": 2067.2990500577316,
+   "speed": 1448.8133440898155,
+   "jitter": 0.06924155900959758,
+   "gap_half": 0.36358128195396083,
+   "omega": 0.9129168987434352,
+   "trails": 5,
+   "objects": "cats",
+   "cat_level": 3,
+   "title": "Will it fill the whole circle?",
+   "overlay": "Fill it?",
+   "sfx": "soft:kalimba",
+   "sub_seed": 164106011,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "japan",
+    "shift": 12,
+    "reverb": 0.24977616009321138,
+    "bed_bpm": 107,
+    "bed": "boom"
+   }
+  },
+  "title": "Will it fill the whole circle? | Physics sim",
+  "description": "Every bounce adds a little size. Watch till the end! #shorts #simulation #satisfying #physics",
+  "first_comment": "How many bounces did you guess? 🤔",
+  "duration": 14.08,
+  "file": "out/2026-11-26/2026-11-26-02-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-02-grow_ball.mp4",
+  "size_bytes": 22602930,
+  "score": 0.999,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 47,
+   "finale_s": 11.88,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 35.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-02-grow_ball.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Watch it reach 100%",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -18.2,
+    "duration_ok": true,
+    "duration": 14.08,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.18,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "4 Jeudi 26/Will it fill the whole circle 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-26-03-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 164101088,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "ramp": 1,
+   "root": 62,
+   "mother_r": 33.564096354058755,
+   "rad": 15.050386019205089,
+   "gravity": 0.0,
+   "speed": 1071.8675398551643,
+   "jitter": 0.08733407620769854,
+   "trails": 2,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.22085461805411674,
+    "bed_bpm": 123,
+    "bed": "four"
+   }
+  },
+  "title": "Will it hit 64 balls? | Satisfying",
+  "description": "One bounce, one new ball. Watch it fill up! #shorts #simulation #satisfying #physics",
+  "first_comment": "Watch it again and count the bounces 👀👇",
+  "duration": 13.88,
+  "file": "out/2026-11-26/2026-11-26-03-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-03-bounce_spawn.mp4",
+  "size_bytes": 22223294,
+  "score": 0.985,
+  "metrics": {
+   "N": 64,
+   "finale_s": 11.68,
+   "gravity": 0.0
+  },
+  "render_s": 19.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-03-bounce_spawn.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "It needs 64 balls to win",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 204,
+    "mean_db": -20.9,
+    "duration_ok": true,
+    "duration": 13.88,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.77,
+    "first_frame_not_black": true,
+    "size_mb": 22.2
+   }
+  },
+  "drive_file": "4 Jeudi 26/Will it hit 64 balls 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-04-strings",
+  "mechanic": "strings",
+  "seed": 164104088,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "root": 57,
+   "k": 2,
+   "names": [
+    "CYAN",
+    "ORANGE"
+   ],
+   "r0": 17.290128562211912,
+   "gravity": 812.5772368684154,
+   "speed": 534.4922491236002,
+   "jitter": 0.057374575393801745,
+   "start": 4,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "trails": 6,
+   "sfx": "soft:musicbox",
+   "sub_seed": 164230792,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "japan",
+    "shift": 0,
+    "reverb": 0.19826893217447597,
+    "bed_bpm": 98,
+    "bed": "boom"
+   }
+  },
+  "title": "Who keeps their strings? | Simulation",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "That last cut was so close... who were you rooting for? 👀",
+  "duration": 14.58,
+  "file": "out/2026-11-26/2026-11-26-04-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-04-strings.mp4",
+  "size_bytes": 23329503,
+  "score": 0.543,
+  "metrics": {
+   "finale_s": 12.37,
+   "winner": "CYAN",
+   "leader_changes": 10,
+   "peak": 7,
+   "final": 2
+  },
+  "render_s": 17.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-04-strings.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Cut a string, lose a life",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.4,
+    "duration_ok": true,
+    "duration": 14.58,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.88,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  },
+  "drive_file": "4 Jeudi 26/Who keeps their strings 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-05-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 164098084,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "color": "PINK",
+   "root": 61,
+   "r0": 97.12364222837355,
+   "growth": 1.3101266529081164,
+   "gravity": 2507.999704572554,
+   "speed": 1166.89565869002,
+   "jitter": 0.10435339962856209,
+   "gap_half": 0.3468589827014886,
+   "omega": 0.91011040099727,
+   "trails": 9,
+   "title": "It grows on every bounce. Can it get out?",
+   "overlay": "Out?",
+   "sfx": "soft:bloop",
+   "sub_seed": 164121841,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.2078018785845811,
+    "bed_bpm": 111,
+    "bed": "boom"
+   }
+  },
+  "title": "It grows on every bounce. Can it get out?",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "Did you think it would make it out? 👇",
+  "duration": 14.13,
+  "file": "out/2026-11-26/2026-11-26-05-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-05-grow_ball.mp4",
+  "size_bytes": 22653024,
+  "score": 0.998,
+  "metrics": {
+   "outcome": "trapped",
+   "bounces": 33,
+   "finale_s": 11.93,
+   "too_big_s": 11.93,
+   "escape_margin": null
+  },
+  "render_s": 15.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-05-grow_ball.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Will it escape in time?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -21.3,
+    "duration_ok": true,
+    "duration": 14.13,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.81,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "4 Jeudi 26/It grows on every bounce Can it get out 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-26-06-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 164103088,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "root": 52,
+   "n": 5,
+   "r_in": 93.33887262797865,
+   "color": "ORANGE",
+   "gravity": 979.759693539605,
+   "speed": 840.9927172337997,
+   "jitter": 0.08513496421719656,
+   "gap": 0.35367594871417696,
+   "omega": 0.930850028808967,
+   "hue0": 0.19325625779928157,
+   "alt": true,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "trails": 10,
+   "r0": 20.0,
+   "objects": "cats",
+   "cat_level": 2,
+   "sfx": "soft:felt",
+   "gap_scale": 1.2088115199999998,
+   "sub_seed": 164142683,
+   "sound": {
+    "inst": "felt",
+    "scale": "japan",
+    "shift": 0,
+    "reverb": 0.26936878481906334,
+    "bed_bpm": 114,
+    "bed": "half"
+   }
+  },
+  "title": "Escape all 5 rings? | Satisfying",
+  "description": "Every ring it escapes shatters. Can it get out? #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Should the next one have 10 rings? 👇",
+  "duration": 13.98,
+  "file": "out/2026-11-26/2026-11-26-06-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-06-rings_escape.mp4",
+  "size_bytes": 22396572,
+  "score": 0.949,
+  "metrics": {
+   "finale_s": 11.77,
+   "n": 5,
+   "bounces": 34,
+   "last_wait": 5.73,
+   "max_wait": 5.73
+  },
+  "render_s": 17.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-06-rings_escape.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Watch the last ring break",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -20.7,
+    "duration_ok": true,
+    "duration": 13.98,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.53,
+    "first_frame_not_black": true,
+    "size_mb": 22.4
+   }
+  },
+  "drive_file": "4 Jeudi 26/Escape all 5 rings 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-26-07-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 164100084,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "objects": "cats",
+   "root": 64,
+   "r0": 27.59875452425597,
+   "ratio": 1.2597720094627538,
+   "gravity": 760.2339176774782,
+   "spawn0": 0.25990244147827385,
+   "spawn1": 0.11283616930426002,
+   "p_levels": [
+    0.5,
+    0.3,
+    0.2
+   ],
+   "title_idx": 3,
+   "overlay_idx": 1,
+   "trails": 0,
+   "chad": true,
+   "sfx": "soft:marimba",
+   "chad_level": 6,
+   "sound": {
+    "inst": "marimba",
+    "scale": "major",
+    "shift": -12,
+    "reverb": 0.2319750904851194,
+    "bed_bpm": 110,
+    "bed": "boom"
+   }
+  },
+  "title": "Will it reach the Chad Cat? | Simulation",
+  "description": "Same cats fuse together. Each one meows a little deeper. #shorts #simulation #satisfying #cat",
+  "first_comment": "Chad Cat or Kitten? Which one are you? 💪🐱👇",
+  "duration": 15.22,
+  "file": "out/2026-11-26/2026-11-26-07-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-07-merge_balls.mp4",
+  "size_bytes": 24337596,
+  "score": 0.862,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 6,
+   "lmax": 8,
+   "finale_s": 13.02,
+   "score": 376
+  },
+  "render_s": 29.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-07-merge_balls.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Merge all the way to Chad Cat",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -22.1,
+    "duration_ok": true,
+    "duration": 15.22,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.66,
+    "first_frame_not_black": true,
+    "size_mb": 24.3
+   }
+  },
+  "drive_file": "4 Jeudi 26/Will it reach the Chad Cat 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-08-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 164106084,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "song": "beat",
+   "beat_style": "drill",
+   "beat_seed": 187996114,
+   "r": 27.587038535240723,
+   "step": 187.541273768999,
+   "h_max": 413.3250857065256,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 5,
+   "sfx": "soft:kalimba",
+   "bpm": 141.3,
+   "gravity": 12000,
+   "notes": 40,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": -12,
+    "reverb": 0.13693534028437304,
+    "bed_bpm": 124,
+    "bed": "boom"
+   }
+  },
+  "title": "This ball makes a beat 🔥 | Physics sim",
+  "description": "A bouncing ball plays a famous melody, note by note. #shorts #simulation #satisfying #music",
+  "first_comment": "Did the drop hit? 🔥👇",
+  "duration": 14.9,
+  "file": "out/2026-11-26/2026-11-26-08-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-08-melody_bounce.mp4",
+  "size_bytes": 23388522,
+  "score": 0.953,
+  "metrics": {
+   "finale_s": 12.69,
+   "song": "drill",
+   "notes": 40,
+   "gravity": 12000
+  },
+  "render_s": 15.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-08-melody_bounce.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "1 bounce = 1 note",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.3,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -18.8,
+    "duration_ok": true,
+    "duration": 14.9,
+    "no_dead_time": true,
+    "longest_still_s": 0.4,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.4
+   }
+  },
+  "drive_file": "4 Jeudi 26/This ball makes a beat 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-09-lane_race",
+  "mechanic": "lane_race",
+  "seed": 164105087,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 56,
+   "mult": 3,
+   "add": 3,
+   "s": 10,
+   "nb": 6,
+   "growth": 1.94,
+   "r": 8.54887627526516,
+   "rm": "×3",
+   "ra": "+3",
+   "left_mult": true,
+   "color_mult": "PURPLE",
+   "color_add": "LIME",
+   "gravity": 1493.3883307063013,
+   "bounce_h": 115.54689833782237,
+   "hp_scale": 8.125562123625022,
+   "title_idx": 0,
+   "overlay_idx": 2,
+   "trails": 2,
+   "sfx": "soft:bloop",
+   "growth_used": 1.94,
+   "hp_scale_used": 4.8753372741750125,
+   "sub_seed": 164113006,
+   "sound": {
+    "inst": "bloop",
+    "scale": "japan",
+    "shift": 12,
+    "reverb": 0.23188013602828378,
+    "bed_bpm": 106,
+    "bed": "boom"
+   }
+  },
+  "title": "×3 or +3: which lane wins? | Satisfying",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Did you pick ×3 or +3? 👇",
+  "duration": 13.53,
+  "file": "out/2026-11-26/2026-11-26-09-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-09-lane_race.mp4",
+  "size_bytes": 21608807,
+  "score": 0.711,
+  "metrics": {
+   "finale_s": 11.32,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.07,
+   "leader_changes": 0,
+   "balls": 268
+  },
+  "render_s": 21.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-09-lane_race.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Multiply or add: who wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -21.3,
+    "duration_ok": true,
+    "duration": 13.53,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.26,
+    "first_frame_not_black": true,
+    "size_mb": 21.6
+   }
+  },
+  "drive_file": "4 Jeudi 26/x3 or +3 which lane wins 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-10-crusher",
+  "mechanic": "crusher",
+  "seed": 164102085,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 59,
+   "colors": [
+    "PURPLE",
+    "PINK",
+    "CYAN",
+    "YELLOW",
+    "GREEN"
+   ],
+   "fill": 0.38389499826625395,
+   "r0": 34.10148612265685,
+   "levels": 3,
+   "crush": 6.0628602972367265,
+   "t_full": 11.802748193284016,
+   "curve": 1.18618152555183,
+   "speed": 309.63894577536354,
+   "wait": 0.37421486639014817,
+   "lift": 251.65898469349463,
+   "gravity": 1600.0,
+   "title_idx": 1,
+   "overlay_idx": 3,
+   "sfx": "soft:musicbox",
+   "sound": {
+    "inst": "musicbox",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.15362377796250967,
+    "bed_bpm": 121,
+    "bed": "half"
+   }
+  },
+  "title": "Can the press go all the way down? | Simulation",
+  "description": "Every ball the press crushes splits into 4 smaller ones. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "That crunch sound though... 🔊 Rate it 1 to 10 👇",
+  "duration": 14.23,
+  "file": "out/2026-11-26/2026-11-26-10-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-10-crusher.mp4",
+  "size_bytes": 22781233,
+  "score": 0.618,
+  "metrics": {
+   "N": 64,
+   "finale_s": 12.02,
+   "n0": 55,
+   "crushed": 3
+  },
+  "render_s": 13.8,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-10-crusher.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Wait for the last crush",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 203,
+    "mean_db": -23.8,
+    "duration_ok": true,
+    "duration": 14.23,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.84,
+    "first_frame_not_black": true,
+    "size_mb": 22.8
+   }
+  },
+  "drive_file": "4 Jeudi 26/Can the press go all the way down 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-01-lane_race",
+  "mechanic": "lane_race",
+  "seed": 178189673,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "root": 57,
+   "mult": 3,
+   "add": 2,
+   "s": 12,
+   "nb": 6,
+   "growth": 1.8800000000000001,
+   "r": 8.73690620613013,
+   "rm": "×3",
+   "ra": "+2",
+   "left_mult": true,
+   "color_mult": "PURPLE",
+   "color_add": "YELLOW",
+   "gravity": 1482.4100218536983,
+   "bounce_h": 138.5110436042496,
+   "hp_scale": 12.311971145948743,
+   "title_idx": 3,
+   "overlay_idx": 2,
+   "trails": 2,
+   "sfx": "soft:bloop",
+   "growth_used": 1.871,
+   "hp_scale_used": 5.363845870092653,
+   "sub_seed": 178213430,
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": 0,
+    "reverb": 0.2519366619872139,
+    "bed_bpm": 103,
+    "bed": "boom"
+   }
+  },
+  "title": "Can 1 ball beat 12? | Simulation",
+  "description": "One lane multiplies, the other adds. Every hit chips a barrier. #shorts #simulation #satisfying #exponential",
+  "first_comment": "Multiply or add: which one would you bet on next time? 👇",
+  "duration": 13.97,
+  "file": "out/2026-11-27/2026-11-27-01-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-01-lane_race.mp4",
+  "size_bytes": 22284020,
+  "score": 0.718,
+  "metrics": {
+   "finale_s": 11.75,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.1,
+   "leader_changes": 0,
+   "balls": 265
+  },
+  "render_s": 22.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-01-lane_race.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Multiply or add: who wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -21.0,
+    "duration_ok": true,
+    "duration": 13.97,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.31,
+    "first_frame_not_black": true,
+    "size_mb": 22.3
+   }
+  },
+  "drive_file": "5 Vendredi 27/Can 1 ball beat 12 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-02-strings",
+  "mechanic": "strings",
+  "seed": 178188678,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "root": 59,
+   "k": 3,
+   "names": [
+    "GREEN",
+    "CYAN",
+    "ORANGE"
+   ],
+   "r0": 26.452630386589973,
+   "gravity": 845.6378184370883,
+   "speed": 541.5408658329004,
+   "jitter": 0.08321449445101561,
+   "start": 3,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 2,
+   "trails": 4,
+   "objects": "cats",
+   "cat_levels": [
+    2,
+    8,
+    3
+   ],
+   "sfx": "soft:kalimba",
+   "sub_seed": 178212435,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "dorian",
+    "shift": 0,
+    "reverb": 0.26068490582748083,
+    "bed_bpm": 97,
+    "bed": "half"
+   }
+  },
+  "title": "Pick a cat. Who survives? | Physics sim",
+  "description": "No strings left = out. Pick your winner before it starts! #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "That last cut was so close... who were you rooting for? 👀",
+  "duration": 15.23,
+  "file": "out/2026-11-27/2026-11-27-02-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-02-strings.mp4",
+  "size_bytes": 24341791,
+  "score": 0.569,
+  "metrics": {
+   "finale_s": 13.02,
+   "winner": "GINGER",
+   "leader_changes": 8,
+   "peak": 10,
+   "final": 3
+  },
+  "render_s": 21.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-02-strings.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Cut a string, lose a life",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -19.7,
+    "duration_ok": true,
+    "duration": 15.23,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.34,
+    "first_frame_not_black": true,
+    "size_mb": 24.3
+   }
+  },
+  "drive_file": "5 Vendredi 27/Pick a cat Who survives 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-03-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 178182680,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "color": "CYAN",
+   "root": 60,
+   "r0": 27.84450086223786,
+   "growth": 7.710152430729698,
+   "gravity": 2149.3232536967926,
+   "speed": 1081.803836089853,
+   "jitter": 0.0993488739164771,
+   "gap_half": 0.431685749189708,
+   "omega": -1.11345807435371,
+   "trails": 7,
+   "title": "Can it fill the circle?",
+   "overlay": "",
+   "sfx": "soft:marimba",
+   "sub_seed": 178206437,
+   "sound": {
+    "inst": "marimba",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.1408086122390005,
+    "bed_bpm": 108,
+    "bed": "four"
+   }
+  },
+  "title": "Can it fill the circle? | Satisfying",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "How many bounces did you guess? 🤔",
+  "duration": 14.38,
+  "file": "out/2026-11-27/2026-11-27-03-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-03-grow_ball.mp4",
+  "size_bytes": 23070801,
+  "score": 0.983,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 48,
+   "finale_s": 12.18,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 19.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-03-grow_ball.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Watch it reach 100%",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -20.4,
+    "duration_ok": true,
+    "duration": 14.38,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.49,
+    "first_frame_not_black": true,
+    "size_mb": 23.1
+   }
+  },
+  "drive_file": "5 Vendredi 27/Can it fill the circle 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-04-crusher",
+  "mechanic": "crusher",
+  "seed": 178186674,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 56,
+   "colors": [
+    "PURPLE",
+    "PINK",
+    "CYAN",
+    "YELLOW",
+    "GREEN"
+   ],
+   "fill": 0.39296765490067,
+   "r0": 35.39525570401645,
+   "levels": 3,
+   "crush": 9.945936418603472,
+   "t_full": 10.742985963410355,
+   "curve": 1.1351836624668872,
+   "speed": 324.3997134196204,
+   "wait": 0.42595146938561373,
+   "lift": 219.82165565465206,
+   "gravity": 1600.0,
+   "title_idx": 2,
+   "overlay_idx": 2,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.17432409126426324,
+    "bed_bpm": 114,
+    "bed": "half"
+   }
+  },
+  "title": "Hydraulic press vs 52 balls | Simulation",
+  "description": "Crush one ball, get four. Watch the count explode. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "What should the press crush next? 👇",
+  "duration": 13.55,
+  "file": "out/2026-11-27/2026-11-27-04-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-04-crusher.mp4",
+  "size_bytes": 21722602,
+  "score": 0.609,
+  "metrics": {
+   "N": 108,
+   "finale_s": 11.33,
+   "n0": 52,
+   "crushed": 18
+  },
+  "render_s": 15.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-04-crusher.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Crush every single ball",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -23.0,
+    "duration_ok": true,
+    "duration": 13.55,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.91,
+    "first_frame_not_black": true,
+    "size_mb": 21.7
+   }
+  },
+  "drive_file": "5 Vendredi 27/Hydraulic press vs 52 balls 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-05-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 178190676,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "song": "beat",
+   "beat_style": "trap",
+   "beat_seed": 571802717,
+   "r": 30.918981693099724,
+   "step": 223.30016969967664,
+   "h_max": 401.4181001572637,
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "trails": 6,
+   "sfx": "soft:musicbox",
+   "bpm": 137.1,
+   "gravity": 12000,
+   "notes": 42,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.17449518090235192,
+    "bed_bpm": 111,
+    "bed": "four"
+   }
+  },
+  "title": "Every bounce is a note... wait for the drop",
+  "description": "Every bounce plays the next note. Did you recognize it? #shorts #simulation #satisfying #music",
+  "first_comment": "Phonk, trap or drill: what should the ball play next? 👇",
+  "duration": 14.83,
+  "file": "out/2026-11-27/2026-11-27-05-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-05-melody_bounce.mp4",
+  "size_bytes": 23043989,
+  "score": 0.957,
+  "metrics": {
+   "finale_s": 12.62,
+   "song": "trap",
+   "notes": 42,
+   "gravity": 12000
+  },
+  "render_s": 16.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-05-melody_bounce.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Every bounce is a note",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.2,
+    "audio": true,
+    "audio_kbps": 196,
+    "mean_db": -20.6,
+    "duration_ok": true,
+    "duration": 14.83,
+    "no_dead_time": true,
+    "longest_still_s": 0.5,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.0
+   }
+  },
+  "drive_file": "5 Vendredi 27/Every bounce is a note wait for the drop 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-27-06-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 178185675,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "ramp": 2,
+   "root": 57,
+   "mother_r": 35.26107633759971,
+   "rad": 12.407794117609209,
+   "gravity": 0.0,
+   "speed": 1080.1640746323214,
+   "jitter": 0.060462598598239,
+   "trails": 0,
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "sfx": "soft:felt",
+   "sound": {
+    "inst": "felt",
+    "scale": "japan",
+    "shift": 0,
+    "reverb": 0.2434810178346628,
+    "bed_bpm": 118,
+    "bed": "four"
+   }
+  },
+  "title": "Will it hit 50 balls? | Satisfying",
+  "description": "Every time the white ball bounces, a new ball appears. #shorts #simulation #satisfying #physics",
+  "first_comment": "Guess the time for 100 next time! 👇",
+  "duration": 14.0,
+  "file": "out/2026-11-27/2026-11-27-06-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-06-bounce_spawn.mp4",
+  "size_bytes": 22416822,
+  "score": 0.993,
+  "metrics": {
+   "N": 50,
+   "finale_s": 11.8,
+   "gravity": 0.0
+  },
+  "render_s": 16.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-06-bounce_spawn.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "1 bounce = 1 new ball",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -18.5,
+    "duration_ok": true,
+    "duration": 14.0,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.84,
+    "first_frame_not_black": true,
+    "size_mb": 22.4
+   }
+  },
+  "drive_file": "5 Vendredi 27/Will it hit 50 balls 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-27-07-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 178184675,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "objects": "cats",
+   "root": 62,
+   "r0": 26.76779479511586,
+   "ratio": 1.2794144193797308,
+   "gravity": 834.930767961703,
+   "spawn0": 0.31453243123722846,
+   "spawn1": 0.13462140245399026,
+   "p_levels": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "trails": 0,
+   "chad": true,
+   "sfx": "soft:bloop",
+   "chad_level": 5,
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.21535589590231724,
+    "bed_bpm": 99,
+    "bed": "four"
+   }
+  },
+  "title": "Kitten to the Chad Cat... can it get there?",
+  "description": "Two identical cats merge into a bigger cat. Meow! #shorts #simulation #satisfying #cat",
+  "first_comment": "Did you see Chad Cat coming? 👇",
+  "duration": 15.33,
+  "file": "out/2026-11-27/2026-11-27-07-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-07-merge_balls.mp4",
+  "size_bytes": 24517468,
+  "score": 0.813,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 5,
+   "lmax": 8,
+   "finale_s": 13.13,
+   "score": 220
+  },
+  "render_s": 28.2,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-07-merge_balls.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Wait for the last merge...",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -22.5,
+    "duration_ok": true,
+    "duration": 15.33,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.62,
+    "first_frame_not_black": true,
+    "size_mb": 24.5
+   }
+  },
+  "drive_file": "5 Vendredi 27/Kitten to the Chad Cat can it get there 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-08-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 178187675,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 58,
+   "n": 7,
+   "r_in": 73.92327234050045,
+   "color": "WHITE",
+   "gravity": 1310.9319446715908,
+   "speed": 650.5624465655728,
+   "jitter": 0.06573418125610998,
+   "gap": 0.2885480466746995,
+   "omega": 0.7402053872386489,
+   "hue0": 0.4598774157579285,
+   "alt": true,
+   "title_idx": 0,
+   "overlay_idx": 1,
+   "trails": 8,
+   "r0": 20.0,
+   "objects": "cats",
+   "cat_level": 0,
+   "sfx": "soft:kalimba",
+   "gap_scale": 2.559918583856229,
+   "sub_seed": 178266865,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.1451089429792029,
+    "bed_bpm": 109,
+    "bed": "boom"
+   }
+  },
+  "title": "Can it escape 7 rings? | Physics sim",
+  "description": "Every ring it escapes shatters. Can it get out? #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "How many of the 7 rings did you think it would break? 👇",
+  "duration": 13.97,
+  "file": "out/2026-11-27/2026-11-27-08-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-08-rings_escape.mp4",
+  "size_bytes": 22340961,
+  "score": 0.948,
+  "metrics": {
+   "finale_s": 11.75,
+   "n": 7,
+   "bounces": 22,
+   "last_wait": 5.72,
+   "max_wait": 5.72
+  },
+  "render_s": 19.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-08-rings_escape.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Escape all 7 rings",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -21.0,
+    "duration_ok": true,
+    "duration": 13.97,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.73,
+    "first_frame_not_black": true,
+    "size_mb": 22.3
+   }
+  },
+  "drive_file": "5 Vendredi 27/Can it escape 7 rings 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-27-09-color_escape",
+  "mechanic": "color_escape",
+  "seed": 178183675,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "colors": [
+    "YELLOW",
+    "BLUE",
+    "PURPLE",
+    "RED"
+   ],
+   "root": 56,
+   "start": 2,
+   "rad": 19.722433434027067,
+   "gravity": 1200.0,
+   "speed": 750.1769028013507,
+   "gap_half": 0.24253596807139852,
+   "omega": -1.318651215759844,
+   "trails": 3,
+   "cap": 24,
+   "title_idx": 1,
+   "overlay_idx": 3,
+   "sfx": "soft:marimba",
+   "sound": {
+    "inst": "marimba",
+    "scale": "japan",
+    "shift": 12,
+    "reverb": 0.24975635756233242,
+    "bed_bpm": 105,
+    "bed": "four"
+   }
+  },
+  "title": "First to 8 escapes wins! | Satisfying",
+  "description": "Every escape spawns two more balls of the same color. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Team Yellow or not? Drop your color below 👇",
+  "duration": 14.98,
+  "file": "out/2026-11-27/2026-11-27-09-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-09-color_escape.mp4",
+  "size_bytes": 23937255,
+  "score": 0.962,
+  "metrics": {
+   "N": 8,
+   "winner": "YELLOW",
+   "margin": 1,
+   "leader_changes": 5,
+   "late": 0.97,
+   "finale_s": 12.78,
+   "max_balls": 26
+  },
+  "render_s": 21.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-09-color_escape.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "Which color wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -19.7,
+    "duration_ok": true,
+    "duration": 14.98,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.46,
+    "first_frame_not_black": true,
+    "size_mb": 23.9
+   }
+  },
+  "drive_file": "5 Vendredi 27/First to 8 escapes wins 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-27-10-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 178182674,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "color": "ORANGE",
+   "root": 63,
+   "r0": 25.855712407610447,
+   "growth": 8.461862894004062,
+   "gravity": 2205.73764616687,
+   "speed": 1270.4846241192843,
+   "jitter": 0.05813640497413724,
+   "gap_half": 0.30144990612611305,
+   "omega": 0.8741169429529687,
+   "trails": 5,
+   "objects": "cats",
+   "cat_level": 6,
+   "title": "Every bounce makes it bigger...",
+   "overlay": "Fill it?",
+   "sfx": "soft:bloop",
+   "sub_seed": 178206431,
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.2707248015258971,
+    "bed_bpm": 108,
+    "bed": "four"
+   }
+  },
+  "title": "Every bounce makes it bigger... | Simulation",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "Rate this chonky cat from 1 to 10 🐱👇",
+  "duration": 14.17,
+  "file": "out/2026-11-27/2026-11-27-10-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-27/2026-11-27-10-grow_ball.mp4",
+  "size_bytes": 22689182,
+  "score": 0.996,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 44,
+   "finale_s": 11.97,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 28.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-27T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-27/qc/2026-11-27-10-grow_ball.jpg",
+  "created": "2026-11-27",
+  "retention": {
+   "hook": "1 bounce = bigger ball",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -21.1,
+    "duration_ok": true,
+    "duration": 14.17,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.38,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "5 Vendredi 27/Every bounce makes it bigger 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-01-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 91932433,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "objects": "planets",
+   "root": 60,
+   "r0": 29.159585240841977,
+   "ratio": 1.2783495130826474,
+   "gravity": 1078.1164884157056,
+   "spawn0": 0.24598364523656255,
+   "spawn1": 0.12035565065513779,
+   "p_levels": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "title_idx": 2,
+   "overlay_idx": 2,
+   "trails": 0,
+   "chad": false,
+   "sfx": "soft:kalimba",
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.26319170481683957,
+    "bed_bpm": 123,
+    "bed": "half"
+   }
+  },
+  "title": "Merge planets until Neptune? | Simulation",
+  "description": "Same planets fuse together under gravity. #shorts #simulation #satisfying #planets",
+  "first_comment": "Should the next one go all the way to the Sun? ☀️👇",
+  "duration": 14.17,
+  "file": "out/2026-11-28/2026-11-28-01-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-01-merge_balls.mp4",
+  "size_bytes": 22699842,
+  "score": 0.897,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 5,
+   "lmax": 7,
+   "finale_s": 11.97,
+   "score": 224
+  },
+  "render_s": 24.2,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-01-merge_balls.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Will it reach Neptune?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.9,
+    "duration_ok": true,
+    "duration": 14.17,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.41,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "6 Samedi 28/Merge planets until Neptune 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-02-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 91938434,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "song": "beat",
+   "beat_style": "trap",
+   "beat_seed": 382976631,
+   "r": 31.22947979266666,
+   "step": 205.378906290497,
+   "h_max": 434.4599561131753,
+   "title_idx": 0,
+   "overlay_idx": 0,
+   "trails": 6,
+   "sfx": "soft:bloop",
+   "bpm": 140.9,
+   "gravity": 12000,
+   "notes": 40,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.13635644385057222,
+    "bed_bpm": 115,
+    "bed": "half"
+   }
+  },
+  "title": "This ball makes a beat 🔥 | Physics sim",
+  "description": "A bouncing ball plays a famous melody, note by note. #shorts #simulation #satisfying #music",
+  "first_comment": "Did the drop hit? 🔥👇",
+  "duration": 14.93,
+  "file": "out/2026-11-28/2026-11-28-02-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-02-melody_bounce.mp4",
+  "size_bytes": 23223027,
+  "score": 0.951,
+  "metrics": {
+   "finale_s": 12.72,
+   "song": "trap",
+   "notes": 40,
+   "gravity": 12000
+  },
+  "render_s": 19.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-02-melody_bounce.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Wait for the beat drop",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.2,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -20.8,
+    "duration_ok": true,
+    "duration": 14.93,
+    "no_dead_time": true,
+    "longest_still_s": 0.5,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.2
+   }
+  },
+  "drive_file": "6 Samedi 28/This ball makes a beat 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-03-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 91930431,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "color": "RED",
+   "root": 55,
+   "r0": 23.2255412581773,
+   "growth": 10.723382418330171,
+   "gravity": 1127.7368362504335,
+   "speed": 1033.716028698727,
+   "jitter": 0.10944906652447842,
+   "gap_half": 0.370164792306451,
+   "omega": 0.7300202912689062,
+   "trails": 6,
+   "title": "How many bounces to fill the ring?",
+   "overlay": "",
+   "sfx": "soft:bloop",
+   "sub_seed": 91954188,
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": 0,
+    "reverb": 0.23739541105971002,
+    "bed_bpm": 114,
+    "bed": "four"
+   }
+  },
+  "title": "How many bounces to fill the ring? | Satisfying",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "Comment your guess for the next one! 👇",
+  "duration": 13.85,
+  "file": "out/2026-11-28/2026-11-28-03-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-03-grow_ball.mp4",
+  "size_bytes": 22222816,
+  "score": 0.985,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 35,
+   "finale_s": 11.65,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 19.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-03-grow_ball.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "1 bounce = bigger ball",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -20.7,
+    "duration_ok": true,
+    "duration": 13.85,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.33,
+    "first_frame_not_black": true,
+    "size_mb": 22.2
+   }
+  },
+  "drive_file": "6 Samedi 28/How many bounces to fill the ring 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-04-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 91933433,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "ramp": 1,
+   "root": 58,
+   "mother_r": 30.400881988048276,
+   "rad": 13.56174641108121,
+   "gravity": 0.0,
+   "speed": 774.8032509691852,
+   "jitter": 0.07748837887440412,
+   "trails": 2,
+   "title_idx": 3,
+   "overlay_idx": 2,
+   "sfx": "soft:felt",
+   "sound": {
+    "inst": "felt",
+    "scale": "dorian",
+    "shift": 0,
+    "reverb": 0.17867842650731036,
+    "bed_bpm": 118,
+    "bed": "four"
+   }
+  },
+  "title": "How fast can it make 50 balls? | Simulation",
+  "description": "One bounce, one new ball. Watch it fill up! #shorts #simulation #satisfying #physics",
+  "first_comment": "How long did you think it would take to hit 50? ⏱️👇",
+  "duration": 14.07,
+  "file": "out/2026-11-28/2026-11-28-04-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-04-bounce_spawn.mp4",
+  "size_bytes": 22537899,
+  "score": 0.998,
+  "metrics": {
+   "N": 50,
+   "finale_s": 11.87,
+   "gravity": 0.0
+  },
+  "render_s": 18.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-04-bounce_spawn.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Watch it hit 50",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -20.4,
+    "duration_ok": true,
+    "duration": 14.07,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.57,
+    "first_frame_not_black": true,
+    "size_mb": 22.5
+   }
+  },
+  "drive_file": "6 Samedi 28/How fast can it make 50 balls 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-28-05-crusher",
+  "mechanic": "crusher",
+  "seed": 91934432,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 52,
+   "colors": [
+    "PINK",
+    "CYAN",
+    "ORANGE"
+   ],
+   "fill": 0.42910369665219994,
+   "r0": 39.63501349547778,
+   "levels": 3,
+   "crush": 8.903558748753703,
+   "t_full": 11.214256317925566,
+   "curve": 1.1340627975659028,
+   "speed": 322.38522469358765,
+   "wait": 0.2669740654949416,
+   "lift": 219.48461911489204,
+   "gravity": 1600.0,
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "sfx": "soft:musicbox",
+   "sound": {
+    "inst": "musicbox",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.24216021592764453,
+    "bed_bpm": 118,
+    "bed": "boom"
+   }
+  },
+  "title": "Hydraulic press vs 45 balls | Physics sim",
+  "description": "Every ball the press crushes splits into 4 smaller ones. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "Guess how long to 162 balls! ⏱️👇",
+  "duration": 14.22,
+  "file": "out/2026-11-28/2026-11-28-05-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-05-crusher.mp4",
+  "size_bytes": 22767469,
+  "score": 0.626,
+  "metrics": {
+   "N": 81,
+   "finale_s": 12.0,
+   "n0": 45,
+   "crushed": 12
+  },
+  "render_s": 15.7,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-05-crusher.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "How deep can it go?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -23.7,
+    "duration_ok": true,
+    "duration": 14.22,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.71,
+    "first_frame_not_black": true,
+    "size_mb": 22.8
+   }
+  },
+  "drive_file": "6 Samedi 28/Hydraulic press vs 45 balls 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-06-lane_race",
+  "mechanic": "lane_race",
+  "seed": 91937429,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "root": 60,
+   "mult": 3,
+   "add": 3,
+   "s": 4,
+   "nb": 6,
+   "growth": 1.6300000000000001,
+   "r": 7.7646792491889665,
+   "rm": "×3",
+   "ra": "+3",
+   "left_mult": true,
+   "color_mult": "CYAN",
+   "color_add": "PINK",
+   "gravity": 1348.6078688995983,
+   "bounce_h": 124.6437517598236,
+   "hp_scale": 10.305201450376227,
+   "title_idx": 2,
+   "overlay_idx": 0,
+   "trails": 2,
+   "sfx": "soft:marimba",
+   "growth_used": 1.568,
+   "hp_scale_used": 6.28001969827984,
+   "sub_seed": 91961186,
+   "sound": {
+    "inst": "marimba",
+    "scale": "japan",
+    "shift": -12,
+    "reverb": 0.14823245324682313,
+    "bed_bpm": 115,
+    "bed": "four"
+   }
+  },
+  "title": "Multiply or add? Pick a lane! | Satisfying",
+  "description": "Starting with 1 ball vs 4 balls. Multiply or add? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Would 1 ball ×3 still win against 9 balls? 🤔👇",
+  "duration": 13.72,
+  "file": "out/2026-11-28/2026-11-28-06-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-06-lane_race.mp4",
+  "size_bytes": 21899311,
+  "score": 0.776,
+  "metrics": {
+   "finale_s": 11.5,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.32,
+   "leader_changes": 1,
+   "balls": 262
+  },
+  "render_s": 19.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-06-lane_race.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Can 1 ball beat 4?",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -19.3,
+    "duration_ok": true,
+    "duration": 13.72,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.2,
+    "first_frame_not_black": true,
+    "size_mb": 21.9
+   }
+  },
+  "drive_file": "6 Samedi 28/Multiply or add Pick a lane 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-28-07-color_escape",
+  "mechanic": "color_escape",
+  "seed": 91931434,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "colors": [
+    "YELLOW",
+    "CYAN",
+    "PURPLE",
+    "BLUE"
+   ],
+   "root": 63,
+   "start": 2,
+   "rad": 19.52584439853784,
+   "gravity": 1200.0,
+   "speed": 662.5289322931268,
+   "gap_half": 0.27504628452377344,
+   "omega": 0.52962096122968,
+   "trails": 4,
+   "cap": 18,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "sfx": "soft:kalimba",
+   "sound": {
+    "inst": "kalimba",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.12184217346629873,
+    "bed_bpm": 122,
+    "bed": "half"
+   }
+  },
+  "title": "First to 10 escapes wins! | Simulation",
+  "description": "A rotating gap, a few colors, one winner. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "That finish was close! Which color were you rooting for? 🏁",
+  "duration": 14.55,
+  "file": "out/2026-11-28/2026-11-28-07-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-07-color_escape.mp4",
+  "size_bytes": 23283025,
+  "score": 0.143,
+  "metrics": {
+   "N": 10,
+   "winner": "YELLOW",
+   "margin": 7,
+   "leader_changes": 0,
+   "late": 0.0,
+   "finale_s": 12.35,
+   "max_balls": 18
+  },
+  "render_s": 19.1,
+  "fps": 60,
+  "scheduled_at": null,
+  "metricool_id": null,
+  "status": "retire_mix",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-07-color_escape.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "4 colors. 1 exit.",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -19.2,
+    "duration_ok": true,
+    "duration": 14.55,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.22,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  }
+ },
+ {
+  "id": "2026-11-28-08-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 91935429,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "root": 61,
+   "n": 7,
+   "r_in": 86.28882283354876,
+   "color": "WHITE",
+   "gravity": 1156.8531098501683,
+   "speed": 868.1440381624247,
+   "jitter": 0.03582916161248528,
+   "gap": 0.3691730763274954,
+   "omega": 1.148943614241655,
+   "hue0": 0.36679555728314694,
+   "alt": true,
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "trails": 6,
+   "r0": 20.0,
+   "objects": "cats",
+   "cat_level": 6,
+   "sfx": "soft:bloop",
+   "gap_scale": 1.4046585734485466,
+   "sub_seed": 92006700,
+   "sound": {
+    "inst": "bloop",
+    "scale": "penta",
+    "shift": -12,
+    "reverb": 0.2242484661347121,
+    "bed_bpm": 102,
+    "bed": "boom"
+   }
+  },
+  "title": "Will the ball escape? | Physics sim",
+  "description": "Every ring it escapes shatters. Can it get out? #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Should the next one have 14 rings? 👇",
+  "duration": 14.55,
+  "file": "out/2026-11-28/2026-11-28-08-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-08-rings_escape.mp4",
+  "size_bytes": 23325857,
+  "score": 0.828,
+  "metrics": {
+   "finale_s": 12.33,
+   "n": 7,
+   "bounces": 25,
+   "last_wait": 2.27,
+   "max_wait": 5.12
+  },
+  "render_s": 18.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-08-rings_escape.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Watch the last ring break",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -22.9,
+    "duration_ok": true,
+    "duration": 14.55,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.7,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  },
+  "drive_file": "6 Samedi 28/Will the ball escape 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-09-strings",
+  "mechanic": "strings",
+  "seed": 91936429,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "root": 60,
+   "k": 3,
+   "names": [
+    "ORANGE",
+    "PURPLE",
+    "GREEN"
+   ],
+   "r0": 27.088470868305173,
+   "gravity": 846.2130528064705,
+   "speed": 534.0447951727422,
+   "jitter": 0.15252582756395566,
+   "start": 5,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 1,
+   "trails": 4,
+   "objects": "cats",
+   "cat_levels": [
+    5,
+    3,
+    2
+   ],
+   "sfx": "soft:bloop",
+   "sub_seed": 92102728,
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.22114601350056368,
+    "bed_bpm": 102,
+    "bed": "four"
+   }
+  },
+  "title": "Pick a cat. Who survives? | Satisfying",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Team Orange or not? 👇",
+  "duration": 14.6,
+  "file": "out/2026-11-28/2026-11-28-09-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-09-strings.mp4",
+  "size_bytes": 23351412,
+  "score": 0.543,
+  "metrics": {
+   "finale_s": 12.38,
+   "winner": "ANGRY CAT",
+   "leader_changes": 4,
+   "peak": 10,
+   "final": 2
+  },
+  "render_s": 15.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-09-strings.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Who keeps a string?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -20.5,
+    "duration_ok": true,
+    "duration": 14.6,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.78,
+    "first_frame_not_black": true,
+    "size_mb": 23.4
+   }
+  },
+  "drive_file": "6 Samedi 28/Pick a cat Who survives 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-28-10-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 91930436,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "color": "ORANGE",
+   "root": 60,
+   "r0": 80.14408896552342,
+   "growth": 1.8033634239449858,
+   "gravity": 1781.9031808104899,
+   "speed": 1436.968948220744,
+   "jitter": 0.0367373584328615,
+   "gap_half": 0.34932322352786827,
+   "omega": 0.8959986334730042,
+   "trails": 9,
+   "objects": "cats",
+   "cat_level": 9,
+   "title": "It grows on every bounce. Can it get out?",
+   "overlay": "",
+   "sfx": "soft:felt",
+   "sub_seed": 91938355,
+   "sound": {
+    "inst": "felt",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.23448923541343952,
+    "bed_bpm": 112,
+    "bed": "four"
+   }
+  },
+  "title": "It grows on every bounce. Can it get out?",
+  "description": "Every bounce adds a little size. Watch till the end! #shorts #simulation #satisfying #physics",
+  "first_comment": "Escape or stuck... what was your guess? 🤔",
+  "duration": 14.57,
+  "file": "out/2026-11-28/2026-11-28-10-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-10-grow_ball.mp4",
+  "size_bytes": 23328538,
+  "score": 0.972,
+  "metrics": {
+   "outcome": "trapped",
+   "bounces": 34,
+   "finale_s": 12.37,
+   "too_big_s": 12.37,
+   "escape_margin": null
+  },
+  "render_s": 17.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-10-grow_ball.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Escape before it's too big",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -18.5,
+    "duration_ok": true,
+    "duration": 14.57,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.66,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  },
+  "drive_file": "6 Samedi 28/It grows on every bounce Can it get out 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-01-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 240412418,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "color": "PINK",
+   "root": 62,
+   "r0": 23.82497069410577,
+   "growth": 8.399133350396195,
+   "gravity": 1777.1328328813006,
+   "speed": 1435.9399481711234,
+   "jitter": 0.10617248977803428,
+   "gap_half": 0.3270761826319112,
+   "omega": -0.6512643278009727,
+   "trails": 9,
+   "title": "How many bounces to fill the ring?",
+   "overlay": "",
+   "sfx": "soft:bloop",
+   "sub_seed": 240428256,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.17075304581659548,
+    "bed_bpm": 122,
+    "bed": "four"
+   }
+  },
+  "title": "How many bounces to fill the ring? | Simulation",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "How many bounces did you guess? 🤔",
+  "duration": 14.07,
+  "file": "out/2026-11-29/2026-11-29-01-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-01-grow_ball.mp4",
+  "size_bytes": 22552514,
+  "score": 0.998,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 45,
+   "finale_s": 11.87,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 18.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-01-grow_ball.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Watch it reach 100%",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 203,
+    "mean_db": -20.8,
+    "duration_ok": true,
+    "duration": 14.07,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.49,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "7 Dimanche 29/How many bounces to fill the ring 8h05 AM.mp4"
+ },
+ {
+  "id": "2026-11-29-02-rings_escape",
+  "mechanic": "rings_escape",
+  "seed": 240417422,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "root": 53,
+   "n": 7,
+   "r_in": 85.74167519338945,
+   "color": "ORANGE",
+   "gravity": 1273.675943726285,
+   "speed": 875.7455157099056,
+   "jitter": 0.08658310669841555,
+   "gap": 0.3562117274798339,
+   "omega": 1.087588154346355,
+   "hue0": 0.4598992756671476,
+   "alt": true,
+   "title_idx": 2,
+   "overlay_idx": 0,
+   "trails": 7,
+   "r0": 18.0,
+   "sfx": "soft:kalimba",
+   "gap_scale": 1.7027038733860898,
+   "sub_seed": 240457017,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.22074672123769257,
+    "bed_bpm": 102,
+    "bed": "half"
+   }
+  },
+  "title": "7 rings. One ball. Can it get out? | Physics sim",
+  "description": "Spinning rings, tiny gaps, and a very determined ball. #shorts #simulation #satisfying #willtheballescape",
+  "first_comment": "Which ring was the hardest? 🤔👇",
+  "duration": 13.5,
+  "file": "out/2026-11-29/2026-11-29-02-rings_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-02-rings_escape.mp4",
+  "size_bytes": 21687997,
+  "score": 0.921,
+  "metrics": {
+   "finale_s": 11.28,
+   "n": 7,
+   "bounces": 25,
+   "last_wait": 5.57,
+   "max_wait": 5.57
+  },
+  "render_s": 19.7,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T17:15:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-02-rings_escape.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "7 rings. 1 ball.",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -20.1,
+    "duration_ok": true,
+    "duration": 13.5,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.7,
+    "first_frame_not_black": true,
+    "size_mb": 21.7
+   }
+  },
+  "drive_file": "7 Dimanche 29/7 rings One ball Can it get out 5h15 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-03-crusher",
+  "mechanic": "crusher",
+  "seed": 240416423,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 55,
+   "colors": [
+    "PINK",
+    "CYAN",
+    "ORANGE"
+   ],
+   "fill": 0.35617933772785676,
+   "r0": 32.451845979306285,
+   "levels": 3,
+   "crush": 7.685044669375448,
+   "t_full": 11.171751114242557,
+   "curve": 1.2581470432123754,
+   "speed": 359.36650437497843,
+   "wait": 0.38893578162742215,
+   "lift": 191.09648129700275,
+   "gravity": 1600.0,
+   "title_idx": 2,
+   "overlay_idx": 2,
+   "sfx": "soft:marimba",
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.12722953566890052,
+    "bed_bpm": 112,
+    "bed": "four"
+   }
+  },
+  "title": "Hydraulic press vs 56 balls | Satisfying",
+  "description": "A hydraulic press, a lot of balls, and very satisfying crunches. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "What should the press crush next? 👇",
+  "duration": 13.72,
+  "file": "out/2026-11-29/2026-11-29-03-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-03-crusher.mp4",
+  "size_bytes": 21984019,
+  "score": 0.621,
+  "metrics": {
+   "N": 112,
+   "finale_s": 11.5,
+   "n0": 56,
+   "crushed": 18
+  },
+  "render_s": 17.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-03-crusher.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "How deep can it go?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -25.6,
+    "duration_ok": true,
+    "duration": 13.72,
+    "no_dead_time": true,
+    "longest_still_s": 0.3,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.74,
+    "first_frame_not_black": true,
+    "size_mb": 22.0
+   }
+  },
+  "drive_file": "7 Dimanche 29/Hydraulic press vs 56 balls 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-04-strings",
+  "mechanic": "strings",
+  "seed": 240418420,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 59,
+   "k": 3,
+   "names": [
+    "PINK",
+    "GREEN",
+    "CYAN"
+   ],
+   "r0": 13.733541713972231,
+   "gravity": 860.6403913288104,
+   "speed": 472.85008516285046,
+   "jitter": 0.07347118425812123,
+   "start": 5,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 1,
+   "trails": 7,
+   "sfx": "soft:felt",
+   "sub_seed": 240497610,
+   "sound": {
+    "inst": "felt",
+    "scale": "dorian",
+    "shift": -12,
+    "reverb": 0.2616880649131894,
+    "bed_bpm": 102,
+    "bed": "boom"
+   }
+  },
+  "title": "Pick a color. Who keeps a string? | Simulation",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Who did you pick before it started? 👇",
+  "duration": 15.42,
+  "file": "out/2026-11-29/2026-11-29-04-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-04-strings.mp4",
+  "size_bytes": 24632432,
+  "score": 0.576,
+  "metrics": {
+   "finale_s": 13.2,
+   "winner": "PINK",
+   "leader_changes": 10,
+   "peak": 6,
+   "final": 3
+  },
+  "render_s": 20.6,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T18:25:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-04-strings.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Pick one. Don't lose it.",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -20.3,
+    "duration_ok": true,
+    "duration": 15.42,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.47,
+    "first_frame_not_black": true,
+    "size_mb": 24.6
+   }
+  },
+  "drive_file": "7 Dimanche 29/Pick a color Who keeps a string 6h25 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-05-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 240412419,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "color": "PURPLE",
+   "root": 63,
+   "r0": 102.07220642139232,
+   "growth": 1.5561551160284242,
+   "gravity": 2246.3957809851245,
+   "speed": 1105.251459496148,
+   "jitter": 0.07072950026254933,
+   "gap_half": 0.37540133225829514,
+   "omega": 1.293112830466955,
+   "trails": 6,
+   "title": "It grows on every bounce. Can it get out?",
+   "overlay": "Out?",
+   "sfx": "soft:musicbox",
+   "sub_seed": 240547042,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "minor_penta",
+    "shift": 0,
+    "reverb": 0.20576978540901875,
+    "bed_bpm": 98,
+    "bed": "four"
+   }
+  },
+  "title": "It grows on every bounce. Can it get out?",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "Did you think it would make it out? 👇",
+  "duration": 14.43,
+  "file": "out/2026-11-29/2026-11-29-05-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-05-grow_ball.mp4",
+  "size_bytes": 23128036,
+  "score": 1.0,
+  "metrics": {
+   "outcome": "escaped",
+   "bounces": 26,
+   "finale_s": 12.23,
+   "too_big_s": null,
+   "escape_margin": 0.051838386097634914
+  },
+  "render_s": 19.2,
+  "fps": 60,
+  "scheduled_at": null,
+  "metricool_id": null,
+  "status": "qc_failed",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-05-grow_ball.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Watch till the very end",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -22.1,
+    "duration_ok": true,
+    "duration": 14.43,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": false,
+    "loop_err": 2.04,
+    "first_frame_not_black": true,
+    "size_mb": 23.1
+   }
+  }
+ },
+ {
+  "id": "2026-11-29-06-color_escape",
+  "mechanic": "color_escape",
+  "seed": 240413423,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "colors": [
+    "GREEN",
+    "ORANGE"
+   ],
+   "root": 56,
+   "start": 2,
+   "rad": 17.647203942384614,
+   "gravity": 0.0,
+   "speed": 665.1648961724927,
+   "gap_half": 0.1812963263541303,
+   "omega": 0.9914450781014118,
+   "trails": 5,
+   "cap": 14,
+   "title_idx": 4,
+   "overlay_idx": 3,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "japan",
+    "shift": 0,
+    "reverb": 0.14559060535508891,
+    "bed_bpm": 116,
+    "bed": "half"
+   }
+  },
+  "title": "Which color reaches 6 first? | Satisfying",
+  "description": "Escape the ring, score a point, multiply. Which color did you pick? #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Which color did you pick? 👇",
+  "duration": 14.65,
+  "file": "out/2026-11-29/2026-11-29-06-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-06-color_escape.mp4",
+  "size_bytes": 23480758,
+  "score": 0.917,
+  "metrics": {
+   "N": 6,
+   "winner": "ORANGE",
+   "margin": 1,
+   "leader_changes": 3,
+   "late": 1.0,
+   "finale_s": 12.45,
+   "max_balls": 15
+  },
+  "render_s": 21.1,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-06-color_escape.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "2 colors. 1 exit.",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -22.1,
+    "duration_ok": true,
+    "duration": 14.65,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.8,
+    "first_frame_not_black": true,
+    "size_mb": 23.5
+   }
+  },
+  "drive_file": "7 Dimanche 29/Which color reaches 6 first 9h35 AM.mp4"
+ },
+ {
+  "id": "2026-11-29-07-merge_balls",
+  "mechanic": "merge_balls",
+  "seed": 240414421,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "objects": "cats",
+   "root": 64,
+   "r0": 24.58259023618986,
+   "ratio": 1.2705211336672184,
+   "gravity": 838.1310235666809,
+   "spawn0": 0.2383978790390037,
+   "spawn1": 0.15131140992959216,
+   "p_levels": [
+    0.5,
+    0.3,
+    0.2
+   ],
+   "title_idx": 2,
+   "overlay_idx": 2,
+   "trails": 0,
+   "chad": true,
+   "sfx": "soft:bloop",
+   "chad_level": 6,
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": -12,
+    "reverb": 0.17165180472379718,
+    "bed_bpm": 119,
+    "bed": "half"
+   }
+  },
+  "title": "Merge cats until the Chad Cat? | Simulation",
+  "description": "Same cats fuse together. Each one meows a little deeper. #shorts #simulation #satisfying #cat",
+  "first_comment": "Did you see Chad Cat coming? 👇",
+  "duration": 13.25,
+  "file": "out/2026-11-29/2026-11-29-07-merge_balls.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-07-merge_balls.mp4",
+  "size_bytes": 21249073,
+  "score": 0.874,
+  "metrics": {
+   "outcome": "max",
+   "goal_level": 6,
+   "lmax": 8,
+   "finale_s": 11.05,
+   "score": 340
+  },
+  "render_s": 24.9,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T12:20:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-07-merge_balls.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Will it reach Chad Cat?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -22.5,
+    "duration_ok": true,
+    "duration": 13.25,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.5,
+    "first_frame_not_black": true,
+    "size_mb": 21.2
+   }
+  },
+  "drive_file": "7 Dimanche 29/Merge cats until the Chad Cat 12h20 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-08-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 240420423,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "song": "beat",
+   "beat_style": "drill",
+   "beat_seed": 641380421,
+   "r": 24.4987290355565,
+   "step": 220.63073451523832,
+   "h_max": 429.71186318775534,
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "trails": 6,
+   "sfx": "soft:kalimba",
+   "bpm": 140.1,
+   "gravity": 12000,
+   "notes": 40,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "minor_penta",
+    "shift": -12,
+    "reverb": 0.20890723472823697,
+    "bed_bpm": 117,
+    "bed": "four"
+   }
+  },
+  "title": "Wait for the beat drop 🔥 | Physics sim",
+  "description": "A bouncing ball plays a famous melody, note by note. #shorts #simulation #satisfying #music",
+  "first_comment": "Should I make a full song with this beat? 👇",
+  "duration": 15.02,
+  "file": "out/2026-11-29/2026-11-29-08-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-08-melody_bounce.mp4",
+  "size_bytes": 23333397,
+  "score": 0.947,
+  "metrics": {
+   "finale_s": 12.79,
+   "song": "drill",
+   "notes": 40,
+   "gravity": 12000
+  },
+  "render_s": 20.0,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-08-melody_bounce.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Wait for the beat drop",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.2,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -19.2,
+    "duration_ok": true,
+    "duration": 15.02,
+    "no_dead_time": true,
+    "longest_still_s": 0.5,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.3
+   }
+  },
+  "drive_file": "7 Dimanche 29/Wait for the beat drop 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-09-lane_race",
+  "mechanic": "lane_race",
+  "seed": 240419423,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "root": 56,
+   "mult": 3,
+   "add": 2,
+   "s": 7,
+   "nb": 5,
+   "growth": 2.09,
+   "r": 8.418633200415623,
+   "rm": "×3",
+   "ra": "+2",
+   "left_mult": true,
+   "color_mult": "YELLOW",
+   "color_add": "PURPLE",
+   "gravity": 1419.997199945184,
+   "bounce_h": 120.62289316546351,
+   "hp_scale": 8.145783324607766,
+   "title_idx": 0,
+   "overlay_idx": 0,
+   "trails": 2,
+   "sfx": "soft:marimba",
+   "growth_used": 2.09,
+   "hp_scale_used": 4.887469994764659,
+   "sub_seed": 240427342,
+   "sound": {
+    "inst": "marimba",
+    "scale": "penta",
+    "shift": 0,
+    "reverb": 0.2179875413776666,
+    "bed_bpm": 111,
+    "bed": "half"
+   }
+  },
+  "title": "×3 or +2: which lane wins? | Satisfying",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Multiply or add: which one would you bet on next time? 👇",
+  "duration": 14.78,
+  "file": "out/2026-11-29/2026-11-29-09-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-09-lane_race.mp4",
+  "size_bytes": 23627900,
+  "score": 0.798,
+  "metrics": {
+   "finale_s": 12.57,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.2,
+   "leader_changes": 1,
+   "balls": 96
+  },
+  "render_s": 17.4,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T10:50:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-09-lane_race.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Pick a lane. Watch.",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -19.0,
+    "duration_ok": true,
+    "duration": 14.78,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.2,
+    "first_frame_not_black": true,
+    "size_mb": 23.6
+   }
+  },
+  "drive_file": "7 Dimanche 29/x3 or +2 which lane wins 10h50 AM.mp4"
+ },
+ {
+  "id": "2026-11-24-11-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 5550123,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "song": "turkish",
+   "bpm": 98.01479106139679,
+   "r": 26.334227277390603,
+   "step": 178.18863109690164,
+   "h_max": 420.3831633328367,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "trails": 5,
+   "sfx": "soft:musicbox",
+   "gravity": 12000,
+   "notes": 51,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "japan",
+    "shift": -12,
+    "reverb": 0.1361183284911744,
+    "bed_bpm": 111,
+    "bed": "boom"
+   }
+  },
+  "title": "This ball knows a famous song | Simulation",
+  "description": "Every bounce plays the next note. Did you recognize it? #shorts #simulation #satisfying #music",
+  "first_comment": "How many notes did it take you to recognize it? 👇",
+  "duration": 14.65,
+  "file": "out/2026-11-24/2026-11-24-11-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-24/2026-11-24-11-melody_bounce.mp4",
+  "size_bytes": 22928444,
+  "score": 0.968,
+  "metrics": {
+   "finale_s": 12.43,
+   "song": "turkish",
+   "notes": 51,
+   "gravity": 12000
+  },
+  "render_s": 15.5,
+  "fps": 60,
+  "scheduled_at": "2026-11-24T14:55:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-24/qc/2026-11-24-11-melody_bounce.jpg",
+  "created": "2026-11-24",
+  "retention": {
+   "hook": "Can you guess the song?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.3,
+    "audio": true,
+    "audio_kbps": 197,
+    "mean_db": -17.5,
+    "duration_ok": true,
+    "duration": 14.65,
+    "no_dead_time": true,
+    "longest_still_s": 0.7,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  },
+  "drive_file": "2 Mardi 24/This ball knows a famous song 2h55 PM.mp4"
+ },
+ {
+  "id": "2026-11-25-11-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 5660137,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "color": "PINK",
+   "root": 59,
+   "r0": 102.76850162275618,
+   "growth": 2.0458795987721414,
+   "gravity": 1305.1230902197146,
+   "speed": 907.3247713181406,
+   "jitter": 0.07300151680106397,
+   "gap_half": 0.36846497198656164,
+   "omega": 0.917586223380485,
+   "trails": 8,
+   "objects": "cats",
+   "cat_level": 6,
+   "title": "It grows on every bounce. Can it get out?",
+   "overlay": "Out?",
+   "sfx": "soft:bloop",
+   "sub_seed": 5699732,
+   "sound": {
+    "inst": "bloop",
+    "scale": "penta",
+    "shift": 12,
+    "reverb": 0.24558752948028473,
+    "bed_bpm": 117,
+    "bed": "half"
+   }
+  },
+  "title": "It grows on every bounce. Can it get out?",
+  "description": "A ball that grows bigger with every single bounce. #shorts #simulation #satisfying #physics",
+  "first_comment": "Did you think it would make it out? 👇",
+  "duration": 14.1,
+  "file": "out/2026-11-25/2026-11-25-11-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-25/2026-11-25-11-grow_ball.mp4",
+  "size_bytes": 22600590,
+  "score": 1.0,
+  "metrics": {
+   "outcome": "trapped",
+   "bounces": 22,
+   "finale_s": 11.9,
+   "too_big_s": 11.9,
+   "escape_margin": null
+  },
+  "render_s": 20.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-25T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-25/qc/2026-11-25-11-grow_ball.jpg",
+  "created": "2026-11-25",
+  "retention": {
+   "hook": "Will it escape in time?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 201,
+    "mean_db": -22.4,
+    "duration_ok": true,
+    "duration": 14.1,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.79,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "3 Mercredi 25/It grows on every bounce Can it get out 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-26-11-color_escape",
+  "mechanic": "color_escape",
+  "seed": 5770140,
+  "params": {
+   "theme": {
+    "name": "graphite",
+    "bg": [
+     [
+      28,
+      30,
+      38
+     ],
+     [
+      4,
+      4,
+      6
+     ]
+    ],
+    "ring": [
+     240,
+     240,
+     255
+    ],
+    "accent": [
+     255,
+     90,
+     110
+    ]
+   },
+   "colors": [
+    "YELLOW",
+    "PINK",
+    "ORANGE",
+    "CYAN"
+   ],
+   "root": 58,
+   "start": 1,
+   "rad": 18.673584688659368,
+   "gravity": 1200.0,
+   "speed": 777.4876408840682,
+   "gap_half": 0.23866587557871047,
+   "omega": -0.7109636022931294,
+   "trails": 4,
+   "cap": 24,
+   "title_idx": 1,
+   "overlay_idx": 1,
+   "sfx": "soft:musicbox",
+   "sound": {
+    "inst": "musicbox",
+    "scale": "japan",
+    "shift": -12,
+    "reverb": 0.2574825700262908,
+    "bed_bpm": 97,
+    "bed": "boom"
+   }
+  },
+  "title": "First to 6 escapes wins! | Simulation",
+  "description": "Escape the ring, score a point, multiply. Which color did you pick? #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Team Yellow or not? Drop your color below 👇",
+  "duration": 13.62,
+  "file": "out/2026-11-26/2026-11-26-11-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-26/2026-11-26-11-color_escape.mp4",
+  "size_bytes": 21822976,
+  "score": 0.993,
+  "metrics": {
+   "N": 6,
+   "winner": "YELLOW",
+   "margin": 1,
+   "leader_changes": 6,
+   "late": 0.96,
+   "finale_s": 11.42,
+   "max_balls": 18
+  },
+  "render_s": 16.2,
+  "fps": 60,
+  "scheduled_at": "2026-11-26T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-26/qc/2026-11-26-11-color_escape.jpg",
+  "created": "2026-11-26",
+  "retention": {
+   "hook": "Which color wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -19.8,
+    "duration_ok": true,
+    "duration": 13.62,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.95,
+    "first_frame_not_black": true,
+    "size_mb": 21.8
+   }
+  },
+  "drive_file": "4 Jeudi 26/First to 6 escapes wins 4h05 PM.mp4"
+ },
+ {
+  "id": "2026-11-28-11-color_escape",
+  "mechanic": "color_escape",
+  "seed": 5880133,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "colors": [
+    "GREEN",
+    "ORANGE",
+    "PURPLE",
+    "YELLOW",
+    "BLUE"
+   ],
+   "root": 58,
+   "start": 2,
+   "rad": 20.73313468106577,
+   "gravity": 500.0,
+   "speed": 551.2923531603736,
+   "gap_half": 0.2680891466840654,
+   "omega": 0.9786536968425918,
+   "trails": 6,
+   "cap": 12,
+   "title_idx": 4,
+   "overlay_idx": 1,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "major",
+    "shift": 12,
+    "reverb": 0.1709775974913934,
+    "bed_bpm": 109,
+    "bed": "four"
+   }
+  },
+  "title": "Which color reaches 7 first? | Simulation",
+  "description": "A rotating gap, a few colors, one winner. #shorts #simulation #satisfying #colorrace",
+  "first_comment": "Pick a color for the next race in the comments! 👇",
+  "duration": 14.3,
+  "file": "out/2026-11-28/2026-11-28-11-color_escape.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-28/2026-11-28-11-color_escape.mp4",
+  "size_bytes": 22922401,
+  "score": 0.997,
+  "metrics": {
+   "N": 7,
+   "winner": "YELLOW",
+   "margin": 1,
+   "leader_changes": 9,
+   "late": 1.0,
+   "finale_s": 12.1,
+   "max_balls": 22
+  },
+  "render_s": 16.2,
+  "fps": 60,
+  "scheduled_at": "2026-11-28T13:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-28/qc/2026-11-28-11-color_escape.jpg",
+  "created": "2026-11-28",
+  "retention": {
+   "hook": "Pick a color. Right now.",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 206,
+    "mean_db": -20.9,
+    "duration_ok": true,
+    "duration": 14.3,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.18,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  },
+  "drive_file": "6 Samedi 28/Which color reaches 7 first 1h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-11-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 5990135,
+  "params": {
+   "variant": "escape",
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "color": "ORANGE",
+   "root": 64,
+   "r0": 89.84549883506477,
+   "growth": 0.6937020204174509,
+   "gravity": 1591.952379520737,
+   "speed": 1268.502800803034,
+   "jitter": 0.049797122027372215,
+   "gap_half": 0.3404213253497468,
+   "omega": -0.7497697548674815,
+   "trails": 7,
+   "title": "Can it escape before it's too big?",
+   "overlay": "Escape?",
+   "sfx": "soft:felt",
+   "sub_seed": 6029730,
+   "sound": {
+    "inst": "felt",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.14001459493853172,
+    "bed_bpm": 101,
+    "bed": "boom"
+   }
+  },
+  "title": "Can it escape before it's too big? | Simulation",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "Be honest, did you call it before the end? 👀",
+  "duration": 14.15,
+  "file": "out/2026-11-29/2026-11-29-11-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-11-grow_ball.mp4",
+  "size_bytes": 22674632,
+  "score": 1.0,
+  "metrics": {
+   "outcome": "escaped",
+   "bounces": 24,
+   "finale_s": 11.95,
+   "too_big_s": null,
+   "escape_margin": 0.22205885485041454
+  },
+  "render_s": 13.0,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T19:40:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-11-grow_ball.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Escape before it's too big",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.8,
+    "duration_ok": true,
+    "duration": 14.15,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 1.97,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "7 Dimanche 29/Can it escape before it's too big 7h40 PM.mp4"
+ },
+ {
+  "id": "2026-11-29-12-bounce_spawn",
+  "mechanic": "bounce_spawn",
+  "seed": 6110134,
+  "params": {
+   "theme": {
+    "name": "ember",
+    "bg": [
+     [
+      48,
+      14,
+      8
+     ],
+     [
+      10,
+      2,
+      2
+     ]
+    ],
+    "ring": [
+     255,
+     150,
+     60
+    ],
+    "accent": [
+     255,
+     240,
+     200
+    ]
+   },
+   "ramp": 2,
+   "root": 57,
+   "mother_r": 36.16295719553272,
+   "rad": 14.290690714617934,
+   "gravity": 0.0,
+   "speed": 1077.8947028922175,
+   "jitter": 0.12369073308619587,
+   "trails": 1,
+   "title_idx": 2,
+   "overlay_idx": 1,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "japan",
+    "shift": 0,
+    "reverb": 0.2555060959404363,
+    "bed_bpm": 106,
+    "bed": "four"
+   }
+  },
+  "title": "1 bounce = 1 new ball. 64 incoming? | Simulation",
+  "description": "Every time the white ball bounces, a new ball appears. #shorts #simulation #satisfying #physics",
+  "first_comment": "Watch it again and count the bounces 👀👇",
+  "duration": 14.1,
+  "file": "out/2026-11-29/2026-11-29-12-bounce_spawn.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2026-11-29/2026-11-29-12-bounce_spawn.mp4",
+  "size_bytes": 22598636,
+  "score": 1.0,
+  "metrics": {
+   "N": 64,
+   "finale_s": 11.9,
+   "gravity": 0.0
+  },
+  "render_s": 14.3,
+  "fps": 60,
+  "scheduled_at": "2026-11-29T16:05:00+08:00",
+  "metricool_id": null,
+  "status": "delivered",
+  "qc_sheet": "out/2026-11-29/qc/2026-11-29-12-bounce_spawn.jpg",
+  "created": "2026-11-29",
+  "retention": {
+   "hook": "Watch it hit 64",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -20.2,
+    "duration_ok": true,
+    "duration": 14.1,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.85,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "7 Dimanche 29/1 bounce = 1 new ball 64 incoming 4h05 PM.mp4"
  }
 ]
