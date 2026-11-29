@@ -49,3 +49,10 @@ Top 5 / Flop 5 (id, titre, vues). Progression Programme Partenaire : abonnés X 
 - Vues par jour : 15 065 (12/11), 20 606 (13/11), 35 352 (14/11), 32 908 (15/11), 47 886 (16/11), 43 585 (17/11), 44 751 (18/11). Les vues ont été multipliées par 3 à 4 depuis le passage au format rétention.
 - Progression : 226 / 1 000 abonnés ; au rythme de 45 000 vues par jour, environ 4 M de vues Shorts sur 90 jours (il en faut 10 M).
 - Production : lot du 23 au 29/11, même mix que la semaine passée (grow_ball=2, color_escape=1.3, le reste à 1), faute de chiffres par mécanique.
+
+## Point du 2026-11-29 (tâche hebdo, semaine du 22 au 29/11)
+- Source : Metricool (YouTube, YTEV01 abonnés, YTEV02 vues par jour, retard de ~3 jours). Pas de vues par vidéo ni par mécanique : vidIQ toujours non réautorisé.
+- Abonnés : 237 (22/11), 246 (23/11), 252 (24/11), 261 (25/11), 267 (26/11), 281 (27/11). Environ 9 par jour.
+- Vues par jour : 45 734 (22/11), 23 628 (23/11), 45 943 (24/11). Pas encore de relevé après le 24/11 (retard).
+- Programme Partenaire : 281 / 1 000 abonnés ; vues Shorts : environ 115 000 relevées du 22 au 24/11, sur 10 M en 90 jours.
+- Production : lot du 30/11 au 06/12 (70 Shorts), en cours. Dossier Drive à créer après le rendu.
