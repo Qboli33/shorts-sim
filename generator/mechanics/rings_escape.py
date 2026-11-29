@@ -5,6 +5,7 @@ et la balle rebondit désormais contre le suivant. Fin : le dernier anneau tombe
 Durée réglée en élargissant ou en resserrant les ouvertures entre deux essais.
 """
 import colorsys
+import os
 
 import numpy as np
 
@@ -26,6 +27,8 @@ OVERLAYS = ["", "", "Escape?", ""]
 
 def sample(rng):
     n = int(rng.integers(5, 9))
+    if os.environ.get("RINGS_N"):                 # nombre d'anneaux imposé pour un lot (ex. 16, demande du 28/11)
+        n = int(os.environ["RINGS_N"])
     p = dict(
         theme=pick_theme(rng),
         root=int(rng.integers(52, 64)),

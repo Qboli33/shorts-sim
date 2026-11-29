@@ -51,6 +51,7 @@ HOOKS = {
     "merge_balls": ["Will it reach {goal}?", "Merge all the way to {goal}", "2 same = 1 bigger", "Wait for the last merge..."],
     "bounce_spawn": ["Can it reach {N} balls?", "It needs {N} balls to win", "1 bounce = 1 new ball", "Watch it hit {N}"],
     "crusher": ["How deep can it go?", "Crush every single ball", "1 crush = 4 balls", "Wait for the last crush"],
+    "color_takeover": ["Which color takes over?", "Pick a color. Survive.", "3 colors. 1 survivor.", "Your color wins? Watch."],
     "rings_escape": ["Can it escape {n} rings?", "Escape all {n} rings", "{n} rings. 1 ball.", "Watch the last ring break"],
     "strings": ["Who keeps a string?", "Pick one. Don't lose it.", "Cut a string, lose a life", "Pick one before it starts"],
     "lane_race": ["Multiply or add: who wins?", "Can 1 ball beat {s}?", "1 ball vs {s} balls", "Pick a lane. Watch."],
@@ -186,7 +187,11 @@ def check(path, finale_s):
     last = subprocess.run(["ffmpeg", "-loglevel", "error", "-sseof", "-0.05", "-i", path, "-vf", "scale=108:192,format=gray",
                            "-f", "rawvideo", "-"], capture_output=True).stdout
     last = np.frombuffer(last, np.uint8).reshape(-1, 192, 108).astype(np.float32)[-1]
-    loop_err = float(np.abs(last - fr[0]).mean())        # dernière image décodée contre la première
+    # 1re image exacte (le filtre fps=10 de _gray_frames prend l'image de t ≈ 0,05 s, faussée quand tout bouge vite dès le départ)
+    first = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-frames:v", "1", "-vf", "scale=108:192,format=gray",
+                            "-f", "rawvideo", "-"], capture_output=True).stdout
+    first = np.frombuffer(first, np.uint8).reshape(192, 108).astype(np.float32)
+    loop_err = float(np.abs(last - first).mean())        # dernière image décodée contre la première
     first_mean = float(fr[0].mean())
     vol = subprocess.run(["ffmpeg", "-i", path, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
     mean_db = float(vol.split("mean_volume:")[1].split("dB")[0]) if "mean_volume:" in vol else -99
