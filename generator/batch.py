@@ -1,7 +1,7 @@
 """Génère un lot de Shorts : simulation des candidates -> sélection -> rendu -> contrôle -> log.
 
 Exemple :
-    python3 -m generator.batch --date 2026-10-27 --count 10 --candidates 15
+    python3 -m generator.batch --date 2026-12-21 --count 6 --candidates 15
     python3 -m generator.batch --date 2026-10-27 --count 10 --weights grow_ball=2,merge_balls=1
 """
 import argparse
@@ -140,7 +140,7 @@ def _render(job):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
-    ap.add_argument("--count", type=int, default=10)
+    ap.add_argument("--count", type=int, default=6)   # 6 par jour depuis le lot du 21/12 (choix de vassili du 14/12)
     ap.add_argument("--candidates", type=int, default=15)
     ap.add_argument("--fps", type=int, default=60)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) // 2))

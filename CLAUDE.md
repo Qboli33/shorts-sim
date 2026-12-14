@@ -11,12 +11,13 @@ Fin de session : `git fetch origin main && git rebase origin/main`, puis commit 
 
 ## Lancer un lot
 ```bash
-python3 -m generator.batch --date 2026-10-27 --count 10 --candidates 15
+python3 -m generator.batch --date 2026-12-21 --count 6 --candidates 15     # 6 par jour depuis le 21/12
 python3 -m generator.batch --date 2026-10-27 --count 10 --weights grow_ball=2,merge_balls=0.5
 ```
 - Simule les candidates en parallèle (tous les cœurs), garde les meilleures selon `score()`, rend, puis ffprobe + planche de 3 images dans `out/<date>/qc/` (non versionnée, à regarder avec Read).
 - Ajoute chaque vidéo à `state/log.json` (statut `rendered`, ou `qc_failed`).
 - Graine de base = hash de la date (reproductible) ; `--seed` pour forcer. `--index-start` pour numéroter un 2e passage le même jour.
+- **6 Shorts par jour, soit 42 par semaine** (choix de vassili du 14/12, à partir du lot du 21/12), même si la tâche hebdo parle encore de 70 : 2 lane_race, 2 strings, 1 crusher, 1 test.
 - **Mix par défaut (bilan du 14/12)** : sans `--weights`, le lot suit `batch.DEFAULT_WEIGHTS` (lane_race 3, strings 3, crusher 2, grow_ball 1, le reste à 0) plus 1 vidéo « test » par jour (`--tests`, tournante dans `TEST_POOL` selon la date ; `--test-pool color_takeover,...` pour tester une nouveauté). `--weights` remet toutes les mécaniques à 1 sauf celles citées (utile pour refaire une vidéo : `--count 1 --weights a=0,b=1`, pas de créneau test avec `--count 1`).
 - Une mécanique ne dépasse jamais 30 % d'un lot de 10 : `quotas()` refuse le lot s'il n'y a pas assez de mécaniques (il en faut au moins 4).
 - Sons : par défaut, le lot répartit les 4 instruments doux (`soft:<instrument>`, en cycle mélangé). `--sfx meow,boing,classic` impose d'autres packs en cycle.
