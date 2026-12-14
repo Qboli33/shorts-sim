@@ -44,7 +44,9 @@ def sample(rng):
         wait=float(rng.uniform(0.25, 0.45)),      # pause plateau levé
         lift=float(rng.uniform(140, 260)),        # remontée entre deux coups (px)
         gravity=1600.0,
-        title_idx=int(rng.integers(len(TITLES))),
+        # Bilan du 14/12 : « 1 crush = 4 balls… » 8 sur 9 sous 100 vues, « Hydraulic press vs N balls » 7 sur 10 ;
+        # « Every crush makes 4 more balls » médiane 12 000. On garde les deux premiers titres.
+        title_idx=int(rng.choice(len(TITLES), p=[0.65, 0.35, 0.0, 0.0])),
         overlay_idx=int(rng.integers(len(OVERLAYS))),
         sfx="soft",
     )
