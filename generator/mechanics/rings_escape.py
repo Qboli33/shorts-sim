@@ -39,7 +39,7 @@ def sample(rng):
         omega=float(rng.uniform(0.7, 1.5)),
         hue0=float(rng.random()),
         alt=bool(rng.random() < 0.6),             # sens de rotation alterné d'un anneau à l'autre
-        title_idx=int(rng.integers(len(TITLES))),
+        title_idx=int(rng.integers(3)),    # « Escape all N rings? » : 500 vues en moyenne (bilan du 14/12), retiré
         overlay_idx=int(rng.integers(len(OVERLAYS))),
         trails=int(rng.integers(6, 11)),
     )
