@@ -56,3 +56,10 @@ Top 5 / Flop 5 (id, titre, vues). Progression Programme Partenaire : abonnés X 
 - Vues par jour : 45 734 (22/11), 23 628 (23/11), 45 943 (24/11). Pas encore de relevé après le 24/11 (retard).
 - Programme Partenaire : 281 / 1 000 abonnés ; vues Shorts : environ 115 000 relevées du 22 au 24/11, sur 10 M en 90 jours.
 - Production : lot du 30/11 au 06/12 (70 Shorts), en cours. Dossier Drive à créer après le rendu.
+
+## Point du 2026-12-27 (semaine du 17 au 27/12)
+- Source : Metricool (YTEV01 abonnés, YTEV02 vues par jour, retard de 1 à 3 jours). Pas de vues par vidéo ni par mécanique : vidIQ toujours non réautorisé.
+- Abonnés : 373 (17/12), 379 (19/12), 382 (21/12), 390 (23/12), 396 (24/12), 400 (26/12). Environ 3 à 5 par jour.
+- Vues par jour : 8 863 (17/12), 19 079 (18/12), 11 038 (19/12), 5 730 (20/12), 7 392 (21/12), 23 470 (22/12), 49 173 (23/12). Très inégal : la journée du 23/12 est la meilleure depuis fin novembre, les autres restent entre 5 000 et 20 000.
+- Programme Partenaire : 400 / 1 000 abonnés. Vues Shorts sur 90 jours : très loin des 10 M (il faudrait environ 110 000 vues par jour).
+- Production : lot du 21 au 27/12 à 6 Shorts par jour (42 au total, mix de la PR 2 : lane_race, strings, crusher, grow_ball et un test par jour). Livré sur le Drive dans « Semaine du 2026-12-21 » (fiche `16mJgN-Uw6n0FTfzQ3C7OXQeB17C_-WDNFxqNfqlyO0Q`).
