@@ -57,25 +57,9 @@ Top 5 / Flop 5 (id, titre, vues). Progression Programme Partenaire : abonnés X 
 - Programme Partenaire : 281 / 1 000 abonnés ; vues Shorts : environ 115 000 relevées du 22 au 24/11, sur 10 M en 90 jours.
 - Production : lot du 30/11 au 06/12 (70 Shorts), en cours. Dossier Drive à créer après le rendu.
 
-## Bilan du 2026-12-14 (fil « Analyser la baisse de vues »)
-- Source : page publique Shorts de la chaîne (502 Shorts, vues, date et durée de chaque vidéo), lue dans le navigateur intégré. vidIQ toujours expiré. Vues au 14/12 ; les Shorts de moins de 4 jours sont exclus des comparaisons.
-- Vues des Shorts publiés par semaine (lundi) : 16/11 266k, 23/11 293k, 30/11 203k, 07/12 111k (incomplète). Médiane par vidéo stable vers 1 100-1 500 jusqu'au 04/12, puis 545.
-- **Les vues viennent des succès** : du 09/11 au 10/12, 39 Shorts sur 334 (12 %) dépassent 5 000 vues et font 65 % des vues. La plupart des autres plafonnent vers 1 000 (le premier test de YouTube).
-
-| Mécanique (09/11-10/12) | Vidéos | Vues moy. | Médiane | < 100 vues | > 5 000 vues | Décision |
-|---|---|---|---|---|---|---|
-| lane_race | 34 | 8 800 | 1 500 | 5 | 12 | 3/10 |
-| strings | 34 | 7 400 | 2 590 | 5 | 12 | 3/10, 85 % de chats |
-| crusher | 33 | 3 650 | 33 | 22 | 7 | 2/10, 2 titres gardés |
-| grow_ball | 55 | 2 170 | 1 420 | 8 | 7 | 1/10, surtout « fill » |
-| rings_escape | 31 | 1 940 | 1 300 | 3 | 1 | test |
-| bounce_spawn | 33 | 1 360 | 1 160 | 4 | 0 | test |
-| merge_balls | 33 | 1 340 | 1 330 | 5 | 0 | test |
-| color_escape | 43 | 1 050 | 1 130 | 9 | 0 | test |
-| color_takeover | 7 | 815 | 1 000 | 1 | 0 | pas reprise (pool test possible) |
-| melody_bounce | 31 | 760 | 910 | 4 | 0 | test |
-
-- Titres : strings « Cut the strings! Which cat survives? » 19 800 de moyenne (3 vidéos), « Pick a cat. Who survives? » 14 500 (6), « Who keeps their strings? » 570. crusher « Every crush makes 4 more balls » médiane 12 000 ; « 1 crush = 4 balls. How deep can it go? » 8 sur 9 sous 100 vues ; « Hydraulic press vs N balls » 7 sur 10. grow_ball « How many bounces to fill the ring? » 4 000. rings « Escape all N rings? » 500.
-- Journées entières bloquées vers 20-100 vues : 10/11 (après 34 envois en 2 jours), 05/12, 06/12, et 10, 12, 13/12 (encore jeunes). Toutes les mécaniques y sont touchées, ce qui ressemble à une limitation au niveau de la chaîne (volume, contenu répétitif) plutôt qu'à une mécanique.
-- Durée (13 à 16 s) et heure de publication : pas d'écart net.
-- Top 5 : « ×3 or +3: which lane wins? » 36k (26/11), « 1 ball ×3 vs 10 balls +5 » 34k (19/11), « Can 1 ball beat 5? » 33k (15/11), « Which cat keeps its strings? » 31k (17/11), « Multiply or add? Pick a lane! » 30k (24/11).
+## Point du 2026-12-27 (semaine du 17 au 27/12)
+- Source : Metricool (YTEV01 abonnés, YTEV02 vues par jour, retard de 1 à 3 jours). Pas de vues par vidéo ni par mécanique : vidIQ toujours non réautorisé.
+- Abonnés : 373 (17/12), 379 (19/12), 382 (21/12), 390 (23/12), 396 (24/12), 400 (26/12). Environ 3 à 5 par jour.
+- Vues par jour : 8 863 (17/12), 19 079 (18/12), 11 038 (19/12), 5 730 (20/12), 7 392 (21/12), 23 470 (22/12), 49 173 (23/12). Très inégal : la journée du 23/12 est la meilleure depuis fin novembre, les autres restent entre 5 000 et 20 000.
+- Programme Partenaire : 400 / 1 000 abonnés. Vues Shorts sur 90 jours : très loin des 10 M (il faudrait environ 110 000 vues par jour).
+- Production : lot du 21 au 27/12 à 6 Shorts par jour (42 au total, mix de la PR 2 : lane_race, strings, crusher, grow_ball et un test par jour). Livré sur le Drive dans « Semaine du 2026-12-21 » (fiche `16mJgN-Uw6n0FTfzQ3C7OXQeB17C_-WDNFxqNfqlyO0Q`).
