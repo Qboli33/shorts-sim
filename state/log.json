@@ -52888,7 +52888,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T08:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-01-melody_bounce.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -52913,7 +52913,8 @@
     "size_mb": 23.5
    }
   },
-  "drive_file": "Every bounce is a note Simulation 8h05 AM.mp4"
+  "drive_file": "Every bounce is a note Simulation 8h05 AM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  },
  {
   "id": "2027-01-01-02-lane_race",
@@ -52996,7 +52997,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T09:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-02-lane_race.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -53021,7 +53022,8 @@
     "size_mb": 22.9
    }
   },
-  "drive_file": "x3 or +2 which lane wins Physics sim 9h35 AM.mp4"
+  "drive_file": "x3 or +2 which lane wins Physics sim 9h35 AM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  },
  {
   "id": "2027-01-01-03-strings",
@@ -53104,7 +53106,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T11:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-03-strings.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -53129,7 +53131,8 @@
     "size_mb": 23.8
    }
   },
-  "drive_file": "Which cat keeps its strings Satisfying 11h05 AM.mp4"
+  "drive_file": "Which cat keeps its strings Satisfying 11h05 AM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  },
  {
   "id": "2027-01-01-04-lane_race",
@@ -53212,7 +53215,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T12:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-04-lane_race.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -53237,7 +53240,8 @@
     "size_mb": 22.8
    }
   },
-  "drive_file": "Can 1 ball beat 4 Simulation 12h35 PM.mp4"
+  "drive_file": "Can 1 ball beat 4 Simulation 12h35 PM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  },
  {
   "id": "2027-01-01-05-crusher",
@@ -53316,7 +53320,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T14:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-05-crusher.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -53341,7 +53345,8 @@
     "size_mb": 22.6
    }
   },
-  "drive_file": "Every crush makes 4 more balls Simulation 2h05 PM.mp4"
+  "drive_file": "Every crush makes 4 more balls Simulation 2h05 PM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  },
  {
   "id": "2027-01-01-06-strings",
@@ -53426,7 +53431,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-01T15:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-01/qc/2027-01-01-06-strings.jpg",
   "created": "2027-01-01",
   "retention": {
@@ -53451,6 +53456,7 @@
     "size_mb": 22.5
    }
   },
-  "drive_file": "Pick a cat Who survives Satisfying 3h35 PM.mp4"
+  "drive_file": "Pick a cat Who survives Satisfying 3h35 PM.mp4",
+  "drive_note": "réencodé crf 22 (envoi PC trop lent à 23 Mo)"
  }
 ]
