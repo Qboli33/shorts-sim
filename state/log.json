@@ -52817,5 +52817,640 @@
     "size_mb": 23.9
    }
   }
+ },
+ {
+  "id": "2027-01-02-01-crusher",
+  "mechanic": "crusher",
+  "seed": 19243748,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 52,
+   "colors": [
+    "RED",
+    "YELLOW"
+   ],
+   "fill": 0.40429706708450025,
+   "r0": 32.943894050392444,
+   "levels": 3,
+   "crush": 6.409299655030245,
+   "t_full": 11.96800728385543,
+   "curve": 1.0492763037497772,
+   "speed": 280.19992056887975,
+   "wait": 0.28520749350609276,
+   "lift": 176.1692378034798,
+   "gravity": 1600.0,
+   "title_idx": 1,
+   "overlay_idx": 0,
+   "sfx": "soft:bloop",
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": 0,
+    "reverb": 0.13510230480627913,
+    "bed_bpm": 107,
+    "bed": "half"
+   }
+  },
+  "title": "Can the press go all the way down? | Simulation",
+  "description": "Every ball the press crushes splits into 4 smaller ones. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "Guess how long to 136 balls! ⏱️👇",
+  "duration": 14.12,
+  "file": "out/2027-01-02/2027-01-02-01-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-01-crusher.mp4",
+  "size_bytes": 22568382,
+  "score": 0.627,
+  "metrics": {
+   "N": 68,
+   "finale_s": 11.9,
+   "n0": 62,
+   "crushed": 2
+  },
+  "render_s": 23.5,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-01-crusher.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "How deep can it go?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -23.2,
+    "duration_ok": true,
+    "duration": 14.12,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.91,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "Can the press go all the way down Simulation 8h05 AM.mp4"
+ },
+ {
+  "id": "2027-01-02-02-lane_race",
+  "mechanic": "lane_race",
+  "seed": 19245750,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "root": 58,
+   "mult": 3,
+   "add": 2,
+   "s": 12,
+   "nb": 5,
+   "growth": 2.2,
+   "r": 8.69639401469834,
+   "rm": "×3",
+   "ra": "+2",
+   "left_mult": true,
+   "color_mult": "RED",
+   "color_add": "GREEN",
+   "gravity": 1301.2708276546507,
+   "bounce_h": 136.42607757147687,
+   "hp_scale": 8.280926571723857,
+   "title_idx": 1,
+   "overlay_idx": 0,
+   "trails": 2,
+   "sfx": "soft:felt",
+   "growth_used": 2.558,
+   "hp_scale_used": 3.1833239975237615,
+   "sub_seed": 19301183,
+   "sound": {
+    "inst": "felt",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.2476153615678229,
+    "bed_bpm": 114,
+    "bed": "boom"
+   }
+  },
+  "title": "1 ball ×3 vs 12 balls +2 | Physics sim",
+  "description": "Starting with 1 ball vs 12 balls. Multiply or add? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Would 1 ball ×3 still win against 17 balls? 🤔👇",
+  "duration": 14.2,
+  "file": "out/2027-01-02/2027-01-02-02-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-02-lane_race.mp4",
+  "size_bytes": 22730784,
+  "score": 0.731,
+  "metrics": {
+   "finale_s": 11.98,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.06,
+   "leader_changes": 0,
+   "balls": 101
+  },
+  "render_s": 27.5,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-02-lane_race.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "1 ball vs 12 balls",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -18.8,
+    "duration_ok": true,
+    "duration": 14.2,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.34,
+    "first_frame_not_black": true,
+    "size_mb": 22.7
+   }
+  },
+  "drive_file": "1 ball x3 vs 12 balls +2 Physics sim 9h35 AM.mp4"
+ },
+ {
+  "id": "2027-01-02-03-strings",
+  "mechanic": "strings",
+  "seed": 19244750,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "root": 52,
+   "k": 3,
+   "names": [
+    "BLUE",
+    "CYAN",
+    "GREEN"
+   ],
+   "r0": 15.342954377302418,
+   "gravity": 902.3371170818568,
+   "speed": 507.9755389253949,
+   "jitter": 0.08447533281833369,
+   "start": 3,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "trails": 4,
+   "sfx": "soft:marimba",
+   "sub_seed": 19284345,
+   "sound": {
+    "inst": "marimba",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.18582536344222356,
+    "bed_bpm": 97,
+    "bed": "boom"
+   }
+  },
+  "title": "Pick a color. Who keeps a string? | Satisfying",
+  "description": "No strings left = out. Pick your winner before it starts! #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "That last cut was so close... who were you rooting for? 👀",
+  "duration": 14.53,
+  "file": "out/2027-01-02/2027-01-02-03-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-03-strings.mp4",
+  "size_bytes": 23208113,
+  "score": 0.541,
+  "metrics": {
+   "finale_s": 12.32,
+   "winner": "GREEN",
+   "leader_changes": 6,
+   "peak": 6,
+   "final": 1
+  },
+  "render_s": 24.8,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T11:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-03-strings.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "Pick one before it starts",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -19.9,
+    "duration_ok": true,
+    "duration": 14.53,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.15,
+    "first_frame_not_black": true,
+    "size_mb": 23.2
+   }
+  },
+  "drive_file": "Pick a color Who keeps a string Satisfying 11h05 AM.mp4"
+ },
+ {
+  "id": "2027-01-02-04-lane_race",
+  "mechanic": "lane_race",
+  "seed": 19245743,
+  "params": {
+   "theme": {
+    "name": "aurora",
+    "bg": [
+     [
+      6,
+      26,
+      40
+     ],
+     [
+      6,
+      4,
+      24
+     ]
+    ],
+    "ring": [
+     110,
+     255,
+     170
+    ],
+    "accent": [
+     255,
+     120,
+     230
+    ]
+   },
+   "root": 61,
+   "mult": 3,
+   "add": 1,
+   "s": 7,
+   "nb": 5,
+   "growth": 1.82,
+   "r": 8.584482487701434,
+   "rm": "×3",
+   "ra": "+1",
+   "left_mult": true,
+   "color_mult": "CYAN",
+   "color_add": "ORANGE",
+   "gravity": 1387.1770885468966,
+   "bounce_h": 128.45283797044215,
+   "hp_scale": 11.633622052589065,
+   "title_idx": 3,
+   "overlay_idx": 0,
+   "trails": 3,
+   "sfx": "soft:bloop",
+   "growth_used": 1.8,
+   "hp_scale_used": 5.2477515244607575,
+   "sub_seed": 19285338,
+   "sound": {
+    "inst": "bloop",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.23567813202148633,
+    "bed_bpm": 105,
+    "bed": "half"
+   }
+  },
+  "title": "Can 1 ball beat 7? | Simulation",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Multiply or add: which one would you bet on next time? 👇",
+  "duration": 13.92,
+  "file": "out/2027-01-02/2027-01-02-04-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-04-lane_race.mp4",
+  "size_bytes": 22260450,
+  "score": 0.78,
+  "metrics": {
+   "finale_s": 11.7,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.33,
+   "leader_changes": 1,
+   "balls": 92
+  },
+  "render_s": 26.2,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T12:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-04-lane_race.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "Can 1 ball beat 7?",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -21.5,
+    "duration_ok": true,
+    "duration": 13.92,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.19,
+    "first_frame_not_black": true,
+    "size_mb": 22.3
+   }
+  },
+  "drive_file": "Can 1 ball beat 7 Simulation 12h35 PM.mp4"
+ },
+ {
+  "id": "2027-01-02-05-strings",
+  "mechanic": "strings",
+  "seed": 19244754,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 56,
+   "k": 3,
+   "names": [
+    "YELLOW",
+    "PURPLE",
+    "BLUE"
+   ],
+   "r0": 24.034748273297016,
+   "gravity": 833.1477071003704,
+   "speed": 473.3572999926419,
+   "jitter": 0.09244918409813559,
+   "start": 5,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 2,
+   "trails": 6,
+   "objects": "cats",
+   "cat_levels": [
+    1,
+    7,
+    5
+   ],
+   "sfx": "soft:musicbox",
+   "sub_seed": 19308106,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "japan",
+    "shift": 12,
+    "reverb": 0.1404569153632817,
+    "bed_bpm": 112,
+    "bed": "four"
+   }
+  },
+  "title": "Pick a cat. Who survives? | Physics sim",
+  "description": "Strings, bounces and a lot of snapping. Who survives? #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Who did you pick before it started? 👇",
+  "duration": 13.65,
+  "file": "out/2027-01-02/2027-01-02-05-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-05-strings.mp4",
+  "size_bytes": 21865825,
+  "score": 0.506,
+  "metrics": {
+   "finale_s": 11.43,
+   "winner": "SNOWBALL",
+   "leader_changes": 7,
+   "peak": 8,
+   "final": 2
+  },
+  "render_s": 24.5,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T14:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-05-strings.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "Who keeps a string?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 199,
+    "mean_db": -20.5,
+    "duration_ok": true,
+    "duration": 13.65,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.47,
+    "first_frame_not_black": true,
+    "size_mb": 21.9
+   }
+  },
+  "drive_file": "Pick a cat Who survives Physics sim 2h05 PM.mp4"
+ },
+ {
+  "id": "2027-01-02-06-grow_ball",
+  "mechanic": "grow_ball",
+  "seed": 19242744,
+  "params": {
+   "variant": "fill",
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "color": "PINK",
+   "root": 55,
+   "r0": 21.38838170649714,
+   "growth": 11.439987490902654,
+   "gravity": 1543.0041970203129,
+   "speed": 1028.8019713854287,
+   "jitter": 0.09770095875352758,
+   "gap_half": 0.4111097212749091,
+   "omega": 0.8351150430011215,
+   "trails": 6,
+   "objects": "cats",
+   "cat_level": 1,
+   "title": "How many bounces to fill the ring?",
+   "overlay": "",
+   "sfx": "soft:kalimba",
+   "sub_seed": 19258582,
+   "sound": {
+    "inst": "kalimba",
+    "scale": "lydian",
+    "shift": 12,
+    "reverb": 0.24725023169171734,
+    "bed_bpm": 102,
+    "bed": "four"
+   }
+  },
+  "title": "How many bounces to fill the ring? | Satisfying",
+  "description": "One ball, one circle, and it grows on every hit. #shorts #simulation #satisfying #physics",
+  "first_comment": "Comment your guess for the next one! 👇",
+  "duration": 13.97,
+  "file": "out/2027-01-02/2027-01-02-06-grow_ball.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-02/2027-01-02-06-grow_ball.mp4",
+  "size_bytes": 22396488,
+  "score": 0.992,
+  "metrics": {
+   "outcome": "full",
+   "bounces": 33,
+   "finale_s": 11.77,
+   "too_big_s": null,
+   "escape_margin": null
+  },
+  "render_s": 34.8,
+  "fps": 60,
+  "scheduled_at": "2027-01-02T15:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-02/qc/2027-01-02-06-grow_ball.jpg",
+  "created": "2027-01-02",
+  "retention": {
+   "hook": "1 bounce = bigger ball",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.5,
+    "duration_ok": true,
+    "duration": 13.97,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.0,
+    "loop_ok": true,
+    "loop_err": 0.34,
+    "first_frame_not_black": true,
+    "size_mb": 22.4
+   }
+  },
+  "drive_file": "How many bounces to fill the ring Satisfying 3h35 PM.mp4"
  }
 ]
