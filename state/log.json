@@ -52817,5 +52817,640 @@
     "size_mb": 23.9
    }
   }
+ },
+ {
+  "id": "2027-01-01-01-melody_bounce",
+  "mechanic": "melody_bounce",
+  "seed": 41200830,
+  "params": {
+   "theme": {
+    "name": "midnight",
+    "bg": [
+     [
+      14,
+      10,
+      40
+     ],
+     [
+      2,
+      2,
+      10
+     ]
+    ],
+    "ring": [
+     120,
+     220,
+     255
+    ],
+    "accent": [
+     255,
+     214,
+     64
+    ]
+   },
+   "song": "beat",
+   "beat_style": "trap",
+   "beat_seed": 738540270,
+   "r": 29.31082724765982,
+   "step": 174.50946484662285,
+   "h_max": 433.2034048497897,
+   "title_idx": 1,
+   "overlay_idx": 2,
+   "trails": 8,
+   "sfx": "soft:bloop",
+   "bpm": 143.7,
+   "gravity": 12000,
+   "notes": 44,
+   "sound": {
+    "inst": "bloop",
+    "scale": "minor_penta",
+    "shift": 12,
+    "reverb": 0.17431597153424544,
+    "bed_bpm": 123,
+    "bed": "four"
+   }
+  },
+  "title": "Every bounce is a note | Simulation",
+  "description": "Every bounce plays the next note. Did you recognize it? #shorts #simulation #satisfying #music",
+  "first_comment": "Should I make a full song with this beat? 👇",
+  "duration": 15.12,
+  "file": "out/2027-01-01/2027-01-01-01-melody_bounce.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-01-melody_bounce.mp4",
+  "size_bytes": 23495434,
+  "score": 0.939,
+  "metrics": {
+   "finale_s": 12.91,
+   "song": "trap",
+   "notes": 44,
+   "gravity": 12000
+  },
+  "render_s": 22.2,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T08:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-01-melody_bounce.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "1 bounce = 1 note",
+   "hook_type": "compte",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.2,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -21.2,
+    "duration_ok": true,
+    "duration": 15.12,
+    "no_dead_time": true,
+    "longest_still_s": 0.4,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.01,
+    "first_frame_not_black": true,
+    "size_mb": 23.5
+   }
+  },
+  "drive_file": "Every bounce is a note Simulation 8h05 AM.mp4"
+ },
+ {
+  "id": "2027-01-01-02-lane_race",
+  "mechanic": "lane_race",
+  "seed": 41199833,
+  "params": {
+   "theme": {
+    "name": "synthwave",
+    "bg": [
+     [
+      40,
+      8,
+      52
+     ],
+     [
+      6,
+      2,
+      18
+     ]
+    ],
+    "ring": [
+     255,
+     80,
+     200
+    ],
+    "accent": [
+     60,
+     230,
+     255
+    ]
+   },
+   "root": 60,
+   "mult": 3,
+   "add": 2,
+   "s": 6,
+   "nb": 5,
+   "growth": 1.9900000000000002,
+   "r": 8.910103675580398,
+   "rm": "×3",
+   "ra": "+2",
+   "left_mult": false,
+   "color_mult": "RED",
+   "color_add": "GREEN",
+   "gravity": 1429.904135410886,
+   "bounce_h": 137.30286638866278,
+   "hp_scale": 13.620637624127522,
+   "title_idx": 0,
+   "overlay_idx": 2,
+   "trails": 2,
+   "sfx": "soft:marimba",
+   "growth_used": 1.99,
+   "hp_scale_used": 4.903429544685908,
+   "sub_seed": 41215671,
+   "sound": {
+    "inst": "marimba",
+    "scale": "lydian",
+    "shift": 0,
+    "reverb": 0.27041105872857574,
+    "bed_bpm": 121,
+    "bed": "four"
+   }
+  },
+  "title": "×3 or +2: which lane wins? | Physics sim",
+  "description": "Starting with 1 ball vs 6 balls. Multiply or add? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Did you pick ×3 or +2? 👇",
+  "duration": 14.35,
+  "file": "out/2027-01-01/2027-01-01-02-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-02-lane_race.mp4",
+  "size_bytes": 22922244,
+  "score": 0.79,
+  "metrics": {
+   "finale_s": 12.13,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.29,
+   "leader_changes": 1,
+   "balls": 95
+  },
+  "render_s": 22.2,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T09:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-02-lane_race.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "Pick a lane. Watch.",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -19.4,
+    "duration_ok": true,
+    "duration": 14.35,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.21,
+    "first_frame_not_black": true,
+    "size_mb": 22.9
+   }
+  },
+  "drive_file": "x3 or +2 which lane wins Physics sim 9h35 AM.mp4"
+ },
+ {
+  "id": "2027-01-01-03-strings",
+  "mechanic": "strings",
+  "seed": 41198829,
+  "params": {
+   "theme": {
+    "name": "violet",
+    "bg": [
+     [
+      26,
+      12,
+      58
+     ],
+     [
+      4,
+      2,
+      14
+     ]
+    ],
+    "ring": [
+     190,
+     140,
+     255
+    ],
+    "accent": [
+     120,
+     255,
+     200
+    ]
+   },
+   "root": 54,
+   "k": 2,
+   "names": [
+    "CYAN",
+    "ORANGE"
+   ],
+   "r0": 28.897429695440643,
+   "gravity": 826.8292324678694,
+   "speed": 532.4714315343804,
+   "jitter": 0.08545154041765614,
+   "start": 4,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 1,
+   "overlay_idx": 0,
+   "trails": 7,
+   "objects": "cats",
+   "cat_levels": [
+    7,
+    5
+   ],
+   "sfx": "soft:felt",
+   "sub_seed": 41309695,
+   "sound": {
+    "inst": "felt",
+    "scale": "japan",
+    "shift": -12,
+    "reverb": 0.19012918843438875,
+    "bed_bpm": 103,
+    "bed": "boom"
+   }
+  },
+  "title": "Which cat keeps its strings? | Satisfying",
+  "description": "Every bounce ties a string. Touch a string and it snaps. Last one with strings wins. #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Who did you pick before it started? 👇",
+  "duration": 14.85,
+  "file": "out/2027-01-01/2027-01-01-03-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-03-strings.mp4",
+  "size_bytes": 23759138,
+  "score": 0.553,
+  "metrics": {
+   "finale_s": 12.63,
+   "winner": "ANGRY CAT",
+   "leader_changes": 7,
+   "peak": 12,
+   "final": 1
+  },
+  "render_s": 21.1,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T11:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-03-strings.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "Pick one. Don't lose it.",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 203,
+    "mean_db": -20.6,
+    "duration_ok": true,
+    "duration": 14.85,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.06,
+    "first_frame_not_black": true,
+    "size_mb": 23.8
+   }
+  },
+  "drive_file": "Which cat keeps its strings Satisfying 11h05 AM.mp4"
+ },
+ {
+  "id": "2027-01-01-04-lane_race",
+  "mechanic": "lane_race",
+  "seed": 41199838,
+  "params": {
+   "theme": {
+    "name": "forest",
+    "bg": [
+     [
+      8,
+      36,
+      22
+     ],
+     [
+      1,
+      8,
+      4
+     ]
+    ],
+    "ring": [
+     150,
+     255,
+     110
+    ],
+    "accent": [
+     255,
+     230,
+     90
+    ]
+   },
+   "root": 61,
+   "mult": 3,
+   "add": 5,
+   "s": 4,
+   "nb": 5,
+   "growth": 2.2,
+   "r": 8.144637730429945,
+   "rm": "×3",
+   "ra": "+5",
+   "left_mult": false,
+   "color_mult": "RED",
+   "color_add": "GREEN",
+   "gravity": 1483.1052849442235,
+   "bounce_h": 130.06265987835923,
+   "hp_scale": 12.351243182469481,
+   "title_idx": 3,
+   "overlay_idx": 1,
+   "trails": 3,
+   "sfx": "soft:musicbox",
+   "growth_used": 2.598,
+   "hp_scale_used": 3.496580120524047,
+   "sub_seed": 41271109,
+   "sound": {
+    "inst": "musicbox",
+    "scale": "lydian",
+    "shift": -12,
+    "reverb": 0.1887613579125275,
+    "bed_bpm": 107,
+    "bed": "four"
+   }
+  },
+  "title": "Can 1 ball beat 4? | Simulation",
+  "description": "Break every barrier first to win. Which rule is stronger? #shorts #simulation #satisfying #exponential",
+  "first_comment": "Did you pick ×3 or +5? 👇",
+  "duration": 14.25,
+  "file": "out/2027-01-01/2027-01-01-04-lane_race.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-04-lane_race.mp4",
+  "size_bytes": 22750822,
+  "score": 0.737,
+  "metrics": {
+   "finale_s": 12.03,
+   "winner": "×3",
+   "underdog_won": true,
+   "margin": 0.03,
+   "leader_changes": 0,
+   "balls": 105
+  },
+  "render_s": 20.5,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T12:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-04-lane_race.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "Multiply or add: who wins?",
+   "hook_type": "question",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 200,
+    "mean_db": -17.6,
+    "duration_ok": true,
+    "duration": 14.25,
+    "no_dead_time": true,
+    "longest_still_s": 0.1,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 0.16,
+    "first_frame_not_black": true,
+    "size_mb": 22.8
+   }
+  },
+  "drive_file": "Can 1 ball beat 4 Simulation 12h35 PM.mp4"
+ },
+ {
+  "id": "2027-01-01-05-crusher",
+  "mechanic": "crusher",
+  "seed": 85039,
+  "params": {
+   "theme": {
+    "name": "noir",
+    "bg": [
+     [
+      8,
+      8,
+      10
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "ring": [
+     215,
+     215,
+     225
+    ],
+    "accent": [
+     255,
+     255,
+     255
+    ],
+    "flat": true
+   },
+   "root": 55,
+   "colors": [
+    "PINK",
+    "CYAN",
+    "ORANGE"
+   ],
+   "fill": 0.3921781554488981,
+   "r0": 35.494866368931206,
+   "levels": 3,
+   "crush": 9.934899865969204,
+   "t_full": 11.176457277232432,
+   "curve": 1.0141095959085584,
+   "speed": 264.07830572637283,
+   "wait": 0.291364981477508,
+   "lift": 219.66462207882725,
+   "gravity": 1600.0,
+   "title_idx": 0,
+   "overlay_idx": 3,
+   "sfx": "soft:felt",
+   "sound": {
+    "inst": "felt",
+    "scale": "minor_penta",
+    "shift": -12,
+    "reverb": 0.17591786190289935,
+    "bed_bpm": 114,
+    "bed": "half"
+   }
+  },
+  "title": "Every crush makes 4 more balls | Simulation",
+  "description": "A hydraulic press, a lot of balls, and very satisfying crunches. #shorts #simulation #satisfying #hydraulicpress",
+  "first_comment": "What should the press crush next? 👇",
+  "duration": 14.12,
+  "file": "out/2027-01-01/2027-01-01-05-crusher.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-05-crusher.mp4",
+  "size_bytes": 22585040,
+  "score": 0.634,
+  "metrics": {
+   "N": 84,
+   "finale_s": 11.9,
+   "n0": 52,
+   "crushed": 10
+  },
+  "render_s": 12.4,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T14:05:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-05-crusher.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "Crush every single ball",
+   "hook_type": "défi",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 198,
+    "mean_db": -24.7,
+    "duration_ok": true,
+    "duration": 14.12,
+    "no_dead_time": true,
+    "longest_still_s": 0.2,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.95,
+    "first_frame_not_black": true,
+    "size_mb": 22.6
+   }
+  },
+  "drive_file": "Every crush makes 4 more balls Simulation 2h05 PM.mp4"
+ },
+ {
+  "id": "2027-01-01-06-strings",
+  "mechanic": "strings",
+  "seed": 41198835,
+  "params": {
+   "theme": {
+    "name": "deepsea",
+    "bg": [
+     [
+      4,
+      30,
+      48
+     ],
+     [
+      0,
+      6,
+      12
+     ]
+    ],
+    "ring": [
+     60,
+     255,
+     210
+    ],
+    "accent": [
+     255,
+     170,
+     60
+    ]
+   },
+   "root": 60,
+   "k": 3,
+   "names": [
+    "PINK",
+    "GREEN",
+    "YELLOW"
+   ],
+   "r0": 27.401980860289612,
+   "gravity": 940.0936540623907,
+   "speed": 533.2420547360173,
+   "jitter": 0.10298602972141195,
+   "start": 4,
+   "min_fin": 10.3,
+   "max_fin": 13.5,
+   "title_idx": 3,
+   "overlay_idx": 3,
+   "trails": 5,
+   "objects": "cats",
+   "cat_levels": [
+    3,
+    8,
+    1
+   ],
+   "sfx": "soft:bloop",
+   "sub_seed": 41365134,
+   "sound": {
+    "inst": "bloop",
+    "scale": "dorian",
+    "shift": 12,
+    "reverb": 0.2459911498947562,
+    "bed_bpm": 96,
+    "bed": "four"
+   }
+  },
+  "title": "Pick a cat. Who survives? | Satisfying",
+  "description": "No strings left = out. Pick your winner before it starts! #shorts #simulation #satisfying #lastonestanding",
+  "first_comment": "Team Pink or not? 👇",
+  "duration": 14.05,
+  "file": "out/2027-01-01/2027-01-01-06-strings.mp4",
+  "url": "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/out/2027-01-01/2027-01-01-06-strings.mp4",
+  "size_bytes": 22501912,
+  "score": 0.522,
+  "metrics": {
+   "finale_s": 11.83,
+   "winner": "SMUG CAT",
+   "leader_changes": 8,
+   "peak": 9,
+   "final": 2
+  },
+  "render_s": 19.2,
+  "fps": 60,
+  "scheduled_at": "2027-01-01T15:35:00+08:00",
+  "metricool_id": null,
+  "status": "rendered",
+  "qc_sheet": "out/2027-01-01/qc/2027-01-01-06-strings.jpg",
+  "created": "2027-01-01",
+  "retention": {
+   "hook": "Pick one before it starts",
+   "hook_type": "pari",
+   "checks": {
+    "format": true,
+    "bitrate_ok": true,
+    "video_mbps": 12.6,
+    "audio": true,
+    "audio_kbps": 202,
+    "mean_db": -20.7,
+    "duration_ok": true,
+    "duration": 14.05,
+    "no_dead_time": true,
+    "longest_still_s": 0.0,
+    "climax_last_2s": true,
+    "climax_from_end": 1.02,
+    "loop_ok": true,
+    "loop_err": 1.65,
+    "first_frame_not_black": true,
+    "size_mb": 22.5
+   }
+  },
+  "drive_file": "Pick a cat Who survives Satisfying 3h35 PM.mp4"
  }
 ]
