@@ -52894,7 +52894,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T08:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-01-crusher.jpg",
   "created": "2027-01-02",
   "retention": {
@@ -53002,7 +53002,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T09:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-02-lane_race.jpg",
   "created": "2027-01-02",
   "retention": {
@@ -53106,7 +53106,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T11:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-03-strings.jpg",
   "created": "2027-01-02",
   "retention": {
@@ -53214,7 +53214,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T12:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-04-lane_race.jpg",
   "created": "2027-01-02",
   "retention": {
@@ -53324,7 +53324,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T14:05:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-05-strings.jpg",
   "created": "2027-01-02",
   "retention": {
@@ -53426,7 +53426,7 @@
   "fps": 60,
   "scheduled_at": "2027-01-02T15:35:00+08:00",
   "metricool_id": null,
-  "status": "rendered",
+  "status": "delivered",
   "qc_sheet": "out/2027-01-02/qc/2027-01-02-06-grow_ball.jpg",
   "created": "2027-01-02",
   "retention": {
