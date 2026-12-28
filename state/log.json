@@ -52255,7 +52255,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T08:05:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-01-strings.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52279,6 +52279,10 @@
         "first_frame_not_black": true,
         "size_mb": 22.8
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   },
   {
@@ -52359,7 +52363,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T09:35:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-02-crusher.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52383,6 +52387,10 @@
         "first_frame_not_black": true,
         "size_mb": 22.8
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   },
   {
@@ -52466,7 +52474,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T11:05:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-03-lane_race.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52490,6 +52498,10 @@
         "first_frame_not_black": true,
         "size_mb": 23.6
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   },
   {
@@ -52573,7 +52585,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T12:35:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-04-strings.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52597,6 +52609,10 @@
         "first_frame_not_black": true,
         "size_mb": 24.1
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   },
   {
@@ -52672,7 +52688,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T14:05:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-05-grow_ball.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52696,6 +52712,10 @@
         "first_frame_not_black": true,
         "size_mb": 22.7
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   },
   {
@@ -52779,7 +52799,7 @@
     "fps": 60,
     "scheduled_at": "2026-12-29T15:35:00+08:00",
     "metricool_id": null,
-    "status": "rendered",
+    "status": "delivered",
     "qc_sheet": "out/2026-12-29/qc/2026-12-29-06-lane_race.jpg",
     "created": "2026-12-29",
     "retention": {
@@ -52803,6 +52823,10 @@
         "first_frame_not_black": true,
         "size_mb": 22.4
       }
+    },
+    "drive": {
+      "reencoded": "crf22",
+      "note": "envoi 23 Mo refusé (délai), copie allégée"
     }
   }
 ]
