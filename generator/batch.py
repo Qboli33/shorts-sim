@@ -27,11 +27,23 @@ MAX_SHARE = 0.3      # une mécanique ne dépasse jamais 3 vidéos sur 10
 # 12 % des vidéos (plus de 5 000 vues) font 65 % des vues, et elles viennent presque toutes de lane_race
 # (moyenne 8 800 vues), strings (7 400, surtout les chats) et crusher (3 600, très inégal). grow_ball suit
 # (2 200) ; les autres plafonnent vers 1 000 vues sans aucun Short au-dessus de 5 000.
-# Avec --count 10 : 3 lane_race, 3 strings, 2 crusher, 1 grow_ball + 1 test. Avec --count 6 : 2, 2, 1 + 1 test.
-DEFAULT_WEIGHTS = {"lane_race": 3, "strings": 3, "crusher": 2, "grow_ball": 1}
+# 29/12 : crusher retiré du mix. Depuis le 23/12, les 7 presses publiées restent à 2-19 vues, 0 % du flux Shorts
+# (YouTube ne les montre plus, sans restriction dans Studio : probablement jugées en doublon, même titre, fond noir,
+# même déroulé). Toujours disponible avec --weights crusher=1, mais à garder rare.
+# Avec --count 6 : 2 lane_race, 2 strings + 2 tests. Avec --count 10 : 3, 3, 2 grow_ball + 2 tests.
+DEFAULT_WEIGHTS = {"lane_race": 3, "strings": 3, "grow_ball": 1}
+# Un titre (sans le suffixe « | Simulation ») déjà utilisé dans les RECENT_TITLES dernières vidéos du journal
+# n'est repris que s'il n'y a pas d'autre candidate : des titres identiques d'un jour à l'autre font passer
+# les Shorts pour des doublons.
+RECENT_TITLES = int(os.environ.get("RECENT_TITLES", 18))
 # Créneau « test » (1 par jour par défaut) : une mécanique qui ne marche pas encore, ou une nouveauté,
 # tournante d'un jour à l'autre pour garder de la variété sans tirer le lot vers le bas.
-TEST_POOL = ["grow_ball", "rings_escape", "merge_balls", "bounce_spawn", "color_escape", "melody_bounce"]
+TEST_POOL = ["rings_escape", "merge_balls", "color_escape", "grow_ball", "bounce_spawn", "melody_bounce"]
+
+
+def base_title(t):
+    """Titre sans le suffixe ajouté par retention.short_title (« | Simulation »…)."""
+    return (t or "").split(" | ")[0].strip().lower()
 
 
 def _jsonable(o):
@@ -145,7 +157,7 @@ def main():
     ap.add_argument("--fps", type=int, default=60)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     ap.add_argument("--weights", default="", help="poids des mécaniques ; vide = DEFAULT_WEIGHTS (les autres à 0)")
-    ap.add_argument("--tests", type=int, default=1, help="vidéos « test » par lot, tirées dans TEST_POOL selon la date")
+    ap.add_argument("--tests", type=int, default=2, help="vidéos « test » par lot, tirées dans TEST_POOL selon la date")
     ap.add_argument("--test-pool", default="", help="mécaniques du créneau test (ex. color_takeover,rings_escape)")
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--index-start", type=int, default=1)
@@ -186,15 +198,16 @@ def main():
         if r.get("error"):
             print("  erreur :", r["mechanic"], r["seed"], r["error"])
 
-    chosen, used_titles = [], set()
+    chosen = []
+    used_titles = {base_title(e.get("title")) for e in load_log()[-RECENT_TITLES:]}
     for n, k in q.items():
         ok = sorted((r for r in res if r["ok"] and r["mechanic"] == n), key=lambda r: -r["score"])
-        # Éviter deux titres identiques dans le même lot quand c'est possible.
+        # Éviter un titre identique dans le lot ou dans les derniers jours quand c'est possible.
         pick = []
         for r in ok:
-            if len(pick) < k and r["title"] not in used_titles:
+            if len(pick) < k and base_title(r["title"]) not in used_titles:
                 pick.append(r)
-                used_titles.add(r["title"])
+                used_titles.add(base_title(r["title"]))
         pick += [r for r in ok if r not in pick][: k - len(pick)]
         chosen += pick
     if len(chosen) < args.count:
