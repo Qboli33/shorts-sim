@@ -22,7 +22,8 @@ Y_TOP, Y_FIRST, Y_LAST, Y_FLOOR = 470.0, 640.0, 1480.0, 1545.0
 PAIRS = [("PURPLE", "LIME"), ("PINK", "CYAN"), ("ORANGE", "BLUE"), ("RED", "GREEN"), ("YELLOW", "PURPLE"), ("CYAN", "ORANGE")]
 
 TITLES = ["{rm} or {ra}: which lane wins?", "1 ball {rm} vs {s} balls {ra}", "Multiply or add? Pick a lane!",
-          "Can 1 ball beat {s}?"]
+          "Can 1 ball beat {s}?", "Left or right? Pick before it starts", "{s} balls head start. Still lose?",
+          "Which wall breaks first?", "Exponential vs linear. Who wins?", "Would you bet on {rm}?"]
 DESCRIPTIONS = ["One lane multiplies, the other adds. Every hit chips a barrier.",
                 "Starting with 1 ball vs {s} balls. Multiply or add?",
                 "Break every barrier first to win. Which rule is stronger?"]

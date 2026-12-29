@@ -28,7 +28,9 @@ OVERLAYS = {"fill": ["", "", "Fill it?", "Full?"], "escape": ["", "", "Escape?",
 
 
 def sample(rng):
-    variant = "escape" if rng.random() < 0.45 else "fill"
+    # Bilan du 14/12 : « fill » marche mieux (« How many bounces to fill the ring? » 4 000 vues en moyenne,
+    # « Can it fill the circle? » 2 400) que « escape » (1 400 à 2 400).
+    variant = "escape" if rng.random() < 0.2 else "fill"
     color = list(NAMED)[rng.integers(len(NAMED))]
     p = dict(
         variant=variant,
@@ -51,7 +53,8 @@ def sample(rng):
     if rng.random() < 0.35:              # parfois un chat qui grossit au lieu d'une balle
         p["objects"] = "cats"
         p["cat_level"] = int(rng.integers(10))
-    p["title"] = TITLES[variant][rng.integers(len(TITLES[variant]))]
+    tw = [0.35, 0.1, 0.4, 0.15] if variant == "fill" else None
+    p["title"] = TITLES[variant][rng.choice(len(TITLES[variant]), p=tw)]
     p["overlay"] = OVERLAYS[variant][rng.integers(len(OVERLAYS[variant]))]
     return p
 

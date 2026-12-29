@@ -21,10 +21,16 @@ MIN_FIN, MAX_FIN = 14.0, 30.0
 
 TITLES = {
     None: ["Last ball standing wins", "Who keeps their strings?", "Cut the strings! Who survives?",
-           "Pick a color. Who keeps a string?"],
+           "Pick a color. Who keeps a string?", "Snap! Which color is last?", "Every bounce ties a new string"],
     "cats": ["Last Cat Standing", "Which cat keeps its strings?", "Cut the strings! Which cat survives?",
-             "Pick a cat. Who survives?"],
+             "Pick a cat. Who survives?", "Pick your cat before it starts", "Snap! Which cat is last?",
+             "Cats on strings. Who's left?"],
 }
+# Bilan du 14/12 (vues publiques, 09/11 au 10/12) : « Pick a cat. Who survives? » 14 500 vues en moyenne,
+# « Cut the strings! Which cat survives? » 19 800, les balles « Who keeps their strings? » 570.
+# 29/12 : nouveaux titres pour ne pas répéter les mêmes d'un jour à l'autre (doublons).
+TITLE_WEIGHTS = {None: [0.25, 0.0, 0.1, 0.25, 0.2, 0.2], "cats": [0.08, 0.12, 0.2, 0.2, 0.15, 0.15, 0.1]}
+CAT_SHARE = 0.85
 DESCRIPTIONS = ["Every bounce ties a string. Touch a string and it snaps. Last one with strings wins.",
                 "Strings, bounces and a lot of snapping. Who survives?",
                 "No strings left = out. Pick your winner before it starts!"]
@@ -35,7 +41,7 @@ CAT_PICK = [2, 3, 1, 5, 7, 8]        # chats bien différents (roux, noir, blanc
 
 def sample(rng):
     k = int(rng.choice([2, 3, 3]))
-    cats = rng.random() < 0.55
+    cats = rng.random() < CAT_SHARE
     names = [str(x) for x in rng.choice(["RED", "BLUE", "YELLOW", "GREEN", "PURPLE", "ORANGE", "PINK", "CYAN"], k, replace=False)]
     p = dict(
         theme=pick_theme(rng),
@@ -48,7 +54,7 @@ def sample(rng):
         jitter=float(np.radians(rng.uniform(3, 9))),
         start=int(rng.integers(3, 6)),
         min_fin=MIN_FIN, max_fin=MAX_FIN,
-        title_idx=int(rng.integers(4)),
+        title_idx=int(rng.choice(len(TITLES["cats" if cats else None]), p=TITLE_WEIGHTS["cats" if cats else None])),
         overlay_idx=int(rng.integers(len(OVERLAYS))),
         trails=int(rng.integers(4, 8)),
     )

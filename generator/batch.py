@@ -1,7 +1,7 @@
 """Génère un lot de Shorts : simulation des candidates -> sélection -> rendu -> contrôle -> log.
 
 Exemple :
-    python3 -m generator.batch --date 2026-10-27 --count 10 --candidates 15
+    python3 -m generator.batch --date 2026-12-21 --count 6 --candidates 15
     python3 -m generator.batch --date 2026-10-27 --count 10 --weights grow_ball=2,merge_balls=1
 """
 import argparse
@@ -22,6 +22,28 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG = os.path.join(ROOT, "state", "log.json")
 RAW = "https://raw.githubusercontent.com/Qboli33/shorts-sim/main/"
 MAX_SHARE = 0.3      # une mécanique ne dépasse jamais 3 vidéos sur 10
+
+# Mix par défaut (bilan du 14/12 sur 334 Shorts publiés du 09/11 au 10/12, vues publiques de la chaîne) :
+# 12 % des vidéos (plus de 5 000 vues) font 65 % des vues, et elles viennent presque toutes de lane_race
+# (moyenne 8 800 vues), strings (7 400, surtout les chats) et crusher (3 600, très inégal). grow_ball suit
+# (2 200) ; les autres plafonnent vers 1 000 vues sans aucun Short au-dessus de 5 000.
+# 29/12 : crusher retiré du mix. Depuis le 23/12, les 7 presses publiées restent à 2-19 vues, 0 % du flux Shorts
+# (YouTube ne les montre plus, sans restriction dans Studio : probablement jugées en doublon, même titre, fond noir,
+# même déroulé). Toujours disponible avec --weights crusher=1, mais à garder rare.
+# Avec --count 6 : 2 lane_race, 2 strings + 2 tests. Avec --count 10 : 3, 3, 2 grow_ball + 2 tests.
+DEFAULT_WEIGHTS = {"lane_race": 3, "strings": 3, "grow_ball": 1}
+# Un titre (sans le suffixe « | Simulation ») déjà utilisé dans les RECENT_TITLES dernières vidéos du journal
+# n'est repris que s'il n'y a pas d'autre candidate : des titres identiques d'un jour à l'autre font passer
+# les Shorts pour des doublons.
+RECENT_TITLES = int(os.environ.get("RECENT_TITLES", 18))
+# Créneau « test » (1 par jour par défaut) : une mécanique qui ne marche pas encore, ou une nouveauté,
+# tournante d'un jour à l'autre pour garder de la variété sans tirer le lot vers le bas.
+TEST_POOL = ["rings_escape", "merge_balls", "color_escape", "grow_ball", "bounce_spawn", "melody_bounce"]
+
+
+def base_title(t):
+    """Titre sans le suffixe ajouté par retention.short_title (« | Simulation »…)."""
+    return (t or "").split(" | ")[0].strip().lower()
 
 
 def _jsonable(o):
@@ -45,9 +67,10 @@ def save_log(entries):
         json.dump(entries, f, indent=1, default=_jsonable, ensure_ascii=False)
 
 
-def quotas(count, weights):
-    """Répartit `count` vidéos selon les poids, chaque mécanique plafonnée à MAX_SHARE."""
-    cap = max(1, math.floor(count * MAX_SHARE)) if count >= 10 else max(1, math.ceil(count * 0.4))
+def quotas(count, weights, cap_count=None):
+    """Répartit `count` vidéos selon les poids, chaque mécanique plafonnée à MAX_SHARE de `cap_count` (le lot entier)."""
+    n_all = cap_count or count
+    cap = max(1, math.floor(n_all * MAX_SHARE)) if n_all >= 10 else max(1, math.ceil(n_all * 0.4))
     names = [n for n in weights if weights[n] > 0]
     if cap * len(names) < count:
         raise SystemExit(f"Impossible : {len(names)} mécaniques x {cap} max < {count} vidéos. Ajouter des mécaniques.")
@@ -129,11 +152,13 @@ def _render(job):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
-    ap.add_argument("--count", type=int, default=10)
+    ap.add_argument("--count", type=int, default=6)   # 6 par jour depuis le lot du 21/12 (choix de vassili du 14/12)
     ap.add_argument("--candidates", type=int, default=15)
     ap.add_argument("--fps", type=int, default=60)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) // 2))
-    ap.add_argument("--weights", default="")
+    ap.add_argument("--weights", default="", help="poids des mécaniques ; vide = DEFAULT_WEIGHTS (les autres à 0)")
+    ap.add_argument("--tests", type=int, default=2, help="vidéos « test » par lot, tirées dans TEST_POOL selon la date")
+    ap.add_argument("--test-pool", default="", help="mécaniques du créneau test (ex. color_takeover,rings_escape)")
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--index-start", type=int, default=1)
     ap.add_argument("--sfx", default="", help="packs sonores imposés, en cycle (ex. meow,boing,classic)")
@@ -142,11 +167,23 @@ def main():
     RET["on"] = not args.classic
     _setup()
 
-    weights = {n: 1.0 for n in MECHANICS}
-    for kv in filter(None, args.weights.split(",")):
-        k, v = kv.split("=")
-        weights[k] = float(v)
-    q = quotas(args.count, weights)
+    if args.weights:
+        weights = {n: 1.0 for n in MECHANICS}
+        for kv in filter(None, args.weights.split(",")):
+            k, v = kv.split("=")
+            weights[k] = float(v)
+    else:
+        weights = {n: float(DEFAULT_WEIGHTS.get(n, 0)) for n in MECHANICS}
+    n_tests = min(max(0, args.tests), max(0, args.count - 1))
+    q = quotas(args.count - n_tests, weights, cap_count=args.count) if args.count - n_tests > 0 else {}
+    if n_tests:
+        pool = [m for m in (args.test_pool.split(",") if args.test_pool else TEST_POOL) if m in MECHANICS]
+        day = int(np.datetime64(args.date, "D").astype(int))
+        # rotation par date : chaque mécanique du pool revient tous les len(pool) jours
+        for t in range(n_tests):
+            m = pool[(day * n_tests + t) % len(pool)]
+            q[m] = q.get(m, 0) + 1
+    print("Mix :", ", ".join(f"{n}={k}" for n, k in q.items() if k))
     base = args.seed if args.seed is not None else int(hashlib.sha1(args.date.encode()).hexdigest()[:7], 16)
     ratio = args.candidates / args.count * (3 if RET["on"] else 1)   # fenêtre courte : 2 à 4 fois moins de candidates valides
     jobs = []
@@ -161,15 +198,16 @@ def main():
         if r.get("error"):
             print("  erreur :", r["mechanic"], r["seed"], r["error"])
 
-    chosen, used_titles = [], set()
+    chosen = []
+    used_titles = {base_title(e.get("title")) for e in load_log()[-RECENT_TITLES:]}
     for n, k in q.items():
         ok = sorted((r for r in res if r["ok"] and r["mechanic"] == n), key=lambda r: -r["score"])
-        # Éviter deux titres identiques dans le même lot quand c'est possible.
+        # Éviter un titre identique dans le lot ou dans les derniers jours quand c'est possible.
         pick = []
         for r in ok:
-            if len(pick) < k and r["title"] not in used_titles:
+            if len(pick) < k and base_title(r["title"]) not in used_titles:
                 pick.append(r)
-                used_titles.add(r["title"])
+                used_titles.add(base_title(r["title"]))
         pick += [r for r in ok if r not in pick][: k - len(pick)]
         chosen += pick
     if len(chosen) < args.count:
